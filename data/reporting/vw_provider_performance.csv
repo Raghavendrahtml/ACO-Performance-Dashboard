@@ -1,0 +1,26 @@
+provider_id,provider_name,provider_group,region,specialty,total_claims,total_claim_cost,avg_claim_cost,total_followups,completed_followups,pending_followups,overdue_followups,followup_completion_rate
+P001,Allison Hill,North Region ACO,North,Endocrinology,55,85188.54,1548.88,34,19,8,7,0.5588
+P002,Noah Rhodes,South Region ACO,South,Primary Care,49,58909.34,1202.23,33,23,6,4,0.697
+P003,Angie Henderson,West Region ACO,North,Primary Care,59,79104.6,1340.76,34,23,5,6,0.6765
+P004,Daniel Wagner,South Region ACO,South,Internal Medicine,71,98208.8,1383.22,43,28,10,5,0.6512
+P005,Cristian Santos,South Region ACO,West,Cardiology,63,90669.18,1439.19,44,29,11,4,0.6591
+P006,Connie Lawrence,East Region ACO,North,Cardiology,82,122886.91,1498.62,49,37,10,2,0.7551
+P007,Abigail Shaffer,East Region ACO,East,Cardiology,82,123337.94,1504.12,57,33,16,8,0.5789
+P008,Gina Moore,East Region ACO,North,Primary Care,107,174173.96,1627.79,62,44,12,6,0.7097
+P009,Gabrielle Davis,North Region ACO,East,Endocrinology,107,166032.41,1551.7,66,42,14,10,0.6364
+P010,Ryan Munoz,North Region ACO,West,Internal Medicine,61,98273.87,1611.05,28,17,8,3,0.6071
+P011,Monica Herrera,West Region ACO,North,Internal Medicine,94,139697.75,1486.15,54,38,10,6,0.7037
+P012,Jamie Arnold,East Region ACO,South,Primary Care,95,154849.79,1630.0,48,27,12,9,0.5625
+P013,Lisa Hensley,South Region ACO,East,Primary Care,95,142098.33,1495.77,49,33,9,7,0.6735
+P014,Michele Williams,North Region ACO,West,Endocrinology,63,90235.85,1432.32,41,30,4,7,0.7317
+P015,Dylan Miller,East Region ACO,South,Endocrinology,75,111473.58,1486.31,48,33,9,6,0.6875
+P016,Brian Ramirez,South Region ACO,East,Primary Care,144,212635.69,1476.64,75,50,12,13,0.6667
+P017,Holly Wood,South Region ACO,South,Pulmonology,85,122104.36,1436.52,47,22,15,10,0.4681
+P018,Derek Zuniga,East Region ACO,South,Endocrinology,82,132957.05,1621.43,48,29,10,9,0.6042
+P019,Lisa Jackson,South Region ACO,North,Endocrinology,103,146532.4,1422.64,67,41,12,14,0.6119
+P020,Carla Gray,East Region ACO,North,Cardiology,83,133530.73,1608.8,77,50,15,12,0.6494
+P021,Margaret Hawkins DDS,South Region ACO,West,Pulmonology,62,97010.55,1564.69,31,18,5,8,0.5806
+P022,Patty Perez,South Region ACO,East,Cardiology,69,89195.53,1292.69,36,23,8,5,0.6389
+P023,Ethan Adams,East Region ACO,West,Internal Medicine,63,102210.26,1622.39,40,26,5,9,0.65
+P024,Tommy Walter,East Region ACO,South,Cardiology,71,90923.66,1280.61,42,29,9,4,0.6905
+P025,Matthew Foster,North Region ACO,North,Primary Care,80,115408.62,1442.61,47,29,11,7,0.617

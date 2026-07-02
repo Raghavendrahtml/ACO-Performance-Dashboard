@@ -1,0 +1,8 @@
+diagnosis_category,total_claims,total_claim_cost,avg_claim_cost
+Respiratory,298,820891.42,2754.67
+Cardiac,279,817262.32,2929.26
+Hypertension,269,396296.93,1473.22
+Diabetes,278,371950.65,1337.95
+General Visit,330,219679.86,665.7
+Orthopedic,276,179476.5,650.28
+Preventive Care,270,172092.02,637.38

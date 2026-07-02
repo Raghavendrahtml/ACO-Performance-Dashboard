@@ -1,0 +1,1201 @@
+followup_id,patient_id,provider_id,consultant_name,followup_date,followup_status,care_gap_type,days_to_complete
+F00001,PT0284,P014,Consultant A,2025-10-07,Completed,Post-Discharge Follow-up,9.0
+F00002,PT0042,P019,Consultant A,2025-07-25,Overdue,Medication Adherence,38.0
+F00003,PT0232,P007,Consultant B,2025-02-19,Pending,Blood Pressure Follow-up,
+F00004,PT0401,P024,Consultant D,2025-09-22,Completed,Annual Wellness Visit,5.0
+F00005,PT0439,P020,Consultant C,2025-11-15,Pending,Diabetes A1C Test,
+F00006,PT0242,P008,Consultant D,2025-05-16,Overdue,Post-Discharge Follow-up,35.0
+F00007,PT0382,P011,Consultant E,2025-11-13,Completed,Diabetes A1C Test,11.0
+F00008,PT0417,P012,Consultant E,2025-07-22,Pending,Preventive Screening,
+F00009,PT0345,P005,Consultant C,2025-09-17,Completed,Medication Adherence,8.0
+F00010,PT0438,P021,Consultant A,2025-06-17,Completed,Blood Pressure Follow-up,12.0
+F00011,PT0293,P003,Consultant A,2025-02-26,Completed,Annual Wellness Visit,6.0
+F00012,PT0293,P003,Consultant E,2025-12-14,Completed,Diabetes A1C Test,12.0
+F00013,PT0086,P002,Consultant D,2025-07-04,Completed,Diabetes A1C Test,11.0
+F00014,PT0128,P005,Consultant D,2025-12-22,Pending,Annual Wellness Visit,
+F00015,PT0206,P020,Consultant D,2025-02-10,Completed,Medication Adherence,2.0
+F00016,PT0433,P009,Consultant A,2025-04-27,Pending,Post-Discharge Follow-up,
+F00017,PT0309,P011,Consultant E,2025-07-22,Completed,Diabetes A1C Test,13.0
+F00018,PT0167,P006,Consultant D,2025-12-30,Completed,Preventive Screening,4.0
+F00019,PT0411,P018,Consultant E,2025-05-14,Completed,Blood Pressure Follow-up,9.0
+F00020,PT0263,P009,Consultant D,2025-09-06,Completed,Annual Wellness Visit,1.0
+F00021,PT0466,P009,Consultant E,2025-06-04,Completed,Diabetes A1C Test,10.0
+F00022,PT0055,P013,Consultant C,2025-04-02,Completed,Annual Wellness Visit,10.0
+F00023,PT0454,P007,Consultant D,2025-12-16,Completed,Blood Pressure Follow-up,7.0
+F00024,PT0234,P020,Consultant E,2025-11-11,Pending,Medication Adherence,
+F00025,PT0495,P012,Consultant A,2025-06-17,Completed,Medication Adherence,7.0
+F00026,PT0135,P019,Consultant C,2025-06-11,Completed,Medication Adherence,1.0
+F00027,PT0004,P025,Consultant D,2025-06-24,Overdue,Post-Discharge Follow-up,30.0
+F00028,PT0333,P016,Consultant D,2025-06-07,Overdue,Blood Pressure Follow-up,33.0
+F00029,PT0067,P021,Consultant E,2025-11-08,Overdue,Annual Wellness Visit,21.0
+F00030,PT0246,P020,Consultant C,2025-05-13,Completed,Medication Adherence,4.0
+F00031,PT0023,P017,Consultant B,2025-11-21,Overdue,Diabetes A1C Test,40.0
+F00032,PT0344,P023,Consultant C,2025-12-25,Pending,Blood Pressure Follow-up,
+F00033,PT0297,P003,Consultant C,2025-11-06,Completed,Post-Discharge Follow-up,7.0
+F00034,PT0340,P009,Consultant A,2025-12-22,Completed,Preventive Screening,1.0
+F00035,PT0487,P011,Consultant B,2025-03-02,Completed,Diabetes A1C Test,14.0
+F00036,PT0374,P007,Consultant D,2025-08-08,Completed,Medication Adherence,3.0
+F00037,PT0129,P023,Consultant D,2025-06-09,Pending,Medication Adherence,
+F00038,PT0285,P024,Consultant E,2025-02-04,Completed,Medication Adherence,6.0
+F00039,PT0273,P004,Consultant B,2025-05-24,Completed,Preventive Screening,2.0
+F00040,PT0455,P023,Consultant C,2025-09-15,Overdue,Blood Pressure Follow-up,17.0
+F00041,PT0323,P004,Consultant D,2025-01-31,Completed,Annual Wellness Visit,9.0
+F00042,PT0214,P016,Consultant E,2025-01-08,Pending,Annual Wellness Visit,
+F00043,PT0218,P014,Consultant D,2025-09-04,Completed,Preventive Screening,9.0
+F00044,PT0133,P008,Consultant B,2025-04-11,Completed,Annual Wellness Visit,9.0
+F00045,PT0062,P001,Consultant C,2025-08-16,Completed,Annual Wellness Visit,10.0
+F00046,PT0445,P018,Consultant D,2025-03-11,Overdue,Preventive Screening,23.0
+F00047,PT0305,P004,Consultant B,2025-11-23,Completed,Medication Adherence,5.0
+F00048,PT0340,P009,Consultant A,2025-03-26,Completed,Annual Wellness Visit,12.0
+F00049,PT0230,P016,Consultant B,2025-09-03,Completed,Blood Pressure Follow-up,5.0
+F00050,PT0331,P015,Consultant E,2025-07-17,Completed,Post-Discharge Follow-up,6.0
+F00051,PT0058,P024,Consultant C,2025-11-22,Completed,Diabetes A1C Test,9.0
+F00052,PT0296,P006,Consultant E,2025-03-31,Completed,Blood Pressure Follow-up,5.0
+F00053,PT0089,P016,Consultant E,2025-12-22,Completed,Diabetes A1C Test,11.0
+F00054,PT0226,P022,Consultant C,2025-05-18,Completed,Annual Wellness Visit,5.0
+F00055,PT0350,P025,Consultant C,2025-06-06,Completed,Preventive Screening,7.0
+F00056,PT0463,P016,Consultant D,2025-06-23,Completed,Preventive Screening,11.0
+F00057,PT0312,P009,Consultant A,2025-02-27,Completed,Diabetes A1C Test,4.0
+F00058,PT0129,P023,Consultant D,2025-05-27,Overdue,Post-Discharge Follow-up,19.0
+F00059,PT0153,P016,Consultant D,2025-12-16,Completed,Post-Discharge Follow-up,12.0
+F00060,PT0018,P019,Consultant A,2025-08-19,Pending,Medication Adherence,
+F00061,PT0127,P020,Consultant B,2025-05-05,Overdue,Preventive Screening,27.0
+F00062,PT0068,P012,Consultant B,2025-09-08,Completed,Diabetes A1C Test,11.0
+F00063,PT0257,P016,Consultant E,2025-10-03,Completed,Medication Adherence,14.0
+F00064,PT0445,P018,Consultant A,2025-09-01,Pending,Blood Pressure Follow-up,
+F00065,PT0394,P022,Consultant E,2025-02-01,Pending,Annual Wellness Visit,
+F00066,PT0042,P019,Consultant B,2025-01-22,Completed,Blood Pressure Follow-up,7.0
+F00067,PT0413,P009,Consultant B,2025-01-17,Completed,Medication Adherence,11.0
+F00068,PT0187,P001,Consultant B,2025-06-16,Completed,Preventive Screening,13.0
+F00069,PT0151,P025,Consultant B,2025-05-17,Completed,Post-Discharge Follow-up,14.0
+F00070,PT0410,P008,Consultant B,2025-06-06,Overdue,Annual Wellness Visit,25.0
+F00071,PT0105,P010,Consultant A,2025-09-21,Completed,Annual Wellness Visit,14.0
+F00072,PT0321,P011,Consultant D,2025-08-14,Pending,Medication Adherence,
+F00073,PT0039,P014,Consultant A,2025-08-06,Completed,Blood Pressure Follow-up,9.0
+F00074,PT0428,P017,Consultant C,2025-05-11,Overdue,Preventive Screening,23.0
+F00075,PT0247,P003,Consultant C,2025-08-07,Overdue,Annual Wellness Visit,23.0
+F00076,PT0378,P002,Consultant B,2025-10-01,Pending,Blood Pressure Follow-up,
+F00077,PT0357,P020,Consultant D,2025-11-05,Pending,Post-Discharge Follow-up,
+F00078,PT0383,P007,Consultant E,2025-02-24,Completed,Annual Wellness Visit,12.0
+F00079,PT0094,P012,Consultant C,2025-05-04,Completed,Preventive Screening,11.0
+F00080,PT0112,P024,Consultant E,2025-08-22,Completed,Post-Discharge Follow-up,3.0
+F00081,PT0367,P011,Consultant E,2025-07-17,Completed,Post-Discharge Follow-up,5.0
+F00082,PT0073,P011,Consultant E,2025-09-28,Completed,Post-Discharge Follow-up,7.0
+F00083,PT0344,P023,Consultant E,2025-02-01,Pending,Blood Pressure Follow-up,
+F00084,PT0181,P020,Consultant D,2025-10-24,Overdue,Preventive Screening,25.0
+F00085,PT0081,P024,Consultant A,2025-05-21,Completed,Medication Adherence,8.0
+F00086,PT0143,P016,Consultant C,2025-07-12,Pending,Diabetes A1C Test,
+F00087,PT0211,P019,Consultant E,2025-10-04,Completed,Preventive Screening,2.0
+F00088,PT0140,P021,Consultant C,2025-03-31,Overdue,Blood Pressure Follow-up,37.0
+F00089,PT0365,P009,Consultant E,2025-11-29,Completed,Diabetes A1C Test,4.0
+F00090,PT0277,P019,Consultant E,2025-05-01,Completed,Diabetes A1C Test,3.0
+F00091,PT0395,P018,Consultant B,2025-02-27,Completed,Preventive Screening,2.0
+F00092,PT0305,P004,Consultant D,2025-01-16,Pending,Medication Adherence,
+F00093,PT0198,P013,Consultant E,2025-04-18,Overdue,Diabetes A1C Test,20.0
+F00094,PT0080,P014,Consultant A,2025-12-31,Completed,Post-Discharge Follow-up,9.0
+F00095,PT0379,P005,Consultant B,2025-03-16,Completed,Annual Wellness Visit,4.0
+F00096,PT0324,P010,Consultant A,2025-04-05,Completed,Diabetes A1C Test,2.0
+F00097,PT0435,P016,Consultant A,2025-02-02,Completed,Preventive Screening,1.0
+F00098,PT0016,P004,Consultant D,2025-07-14,Completed,Annual Wellness Visit,8.0
+F00099,PT0060,P016,Consultant E,2025-11-20,Completed,Post-Discharge Follow-up,1.0
+F00100,PT0226,P022,Consultant E,2025-12-13,Pending,Medication Adherence,
+F00101,PT0374,P007,Consultant A,2025-01-06,Pending,Post-Discharge Follow-up,
+F00102,PT0233,P008,Consultant B,2025-07-10,Completed,Medication Adherence,5.0
+F00103,PT0460,P022,Consultant C,2025-02-01,Pending,Preventive Screening,
+F00104,PT0008,P017,Consultant C,2025-06-13,Completed,Preventive Screening,9.0
+F00105,PT0059,P018,Consultant E,2025-09-19,Completed,Annual Wellness Visit,2.0
+F00106,PT0254,P001,Consultant C,2025-08-04,Pending,Post-Discharge Follow-up,
+F00107,PT0414,P019,Consultant C,2025-06-08,Completed,Medication Adherence,4.0
+F00108,PT0418,P011,Consultant C,2025-12-13,Overdue,Annual Wellness Visit,33.0
+F00109,PT0499,P020,Consultant A,2025-08-23,Completed,Medication Adherence,4.0
+F00110,PT0170,P023,Consultant C,2025-05-23,Overdue,Blood Pressure Follow-up,15.0
+F00111,PT0351,P001,Consultant D,2025-08-13,Overdue,Annual Wellness Visit,33.0
+F00112,PT0089,P016,Consultant A,2025-08-12,Completed,Medication Adherence,12.0
+F00113,PT0329,P018,Consultant D,2025-08-05,Overdue,Blood Pressure Follow-up,36.0
+F00114,PT0309,P011,Consultant D,2025-07-09,Completed,Blood Pressure Follow-up,1.0
+F00115,PT0448,P017,Consultant A,2025-12-27,Overdue,Diabetes A1C Test,37.0
+F00116,PT0239,P012,Consultant D,2025-10-05,Overdue,Blood Pressure Follow-up,15.0
+F00117,PT0237,P007,Consultant E,2025-05-18,Completed,Post-Discharge Follow-up,10.0
+F00118,PT0346,P015,Consultant E,2025-01-08,Completed,Blood Pressure Follow-up,9.0
+F00119,PT0305,P004,Consultant B,2025-08-09,Pending,Medication Adherence,
+F00120,PT0066,P019,Consultant E,2025-03-14,Completed,Medication Adherence,5.0
+F00121,PT0257,P016,Consultant E,2025-11-15,Completed,Medication Adherence,10.0
+F00122,PT0174,P017,Consultant D,2025-01-08,Completed,Post-Discharge Follow-up,10.0
+F00123,PT0136,P025,Consultant E,2025-10-12,Completed,Post-Discharge Follow-up,7.0
+F00124,PT0187,P001,Consultant A,2025-08-30,Overdue,Post-Discharge Follow-up,33.0
+F00125,PT0292,P017,Consultant D,2025-11-11,Overdue,Annual Wellness Visit,36.0
+F00126,PT0389,P015,Consultant E,2025-08-08,Completed,Diabetes A1C Test,6.0
+F00127,PT0361,P021,Consultant A,2025-10-19,Completed,Medication Adherence,14.0
+F00128,PT0119,P009,Consultant E,2025-05-02,Overdue,Diabetes A1C Test,15.0
+F00129,PT0455,P023,Consultant B,2025-08-09,Completed,Preventive Screening,2.0
+F00130,PT0302,P019,Consultant C,2025-08-21,Pending,Preventive Screening,
+F00131,PT0468,P008,Consultant B,2025-07-14,Completed,Annual Wellness Visit,9.0
+F00132,PT0027,P015,Consultant E,2025-01-03,Completed,Post-Discharge Follow-up,2.0
+F00133,PT0217,P006,Consultant A,2025-08-25,Completed,Blood Pressure Follow-up,3.0
+F00134,PT0297,P003,Consultant A,2025-08-24,Completed,Medication Adherence,6.0
+F00135,PT0373,P023,Consultant A,2025-12-10,Completed,Preventive Screening,12.0
+F00136,PT0464,P003,Consultant D,2025-11-05,Completed,Diabetes A1C Test,5.0
+F00137,PT0022,P018,Consultant A,2025-10-05,Pending,Preventive Screening,
+F00138,PT0044,P017,Consultant E,2025-03-16,Pending,Blood Pressure Follow-up,
+F00139,PT0167,P006,Consultant E,2025-07-26,Completed,Diabetes A1C Test,12.0
+F00140,PT0405,P012,Consultant B,2025-03-14,Completed,Post-Discharge Follow-up,3.0
+F00141,PT0170,P023,Consultant E,2025-10-28,Overdue,Annual Wellness Visit,25.0
+F00142,PT0257,P016,Consultant C,2025-07-07,Completed,Blood Pressure Follow-up,13.0
+F00143,PT0013,P015,Consultant E,2025-06-27,Overdue,Preventive Screening,18.0
+F00144,PT0395,P018,Consultant A,2025-06-13,Completed,Medication Adherence,8.0
+F00145,PT0083,P001,Consultant B,2025-01-02,Pending,Post-Discharge Follow-up,
+F00146,PT0433,P009,Consultant C,2025-09-12,Completed,Annual Wellness Visit,14.0
+F00147,PT0335,P008,Consultant A,2025-01-26,Pending,Annual Wellness Visit,
+F00148,PT0365,P009,Consultant C,2025-07-29,Completed,Blood Pressure Follow-up,4.0
+F00149,PT0039,P014,Consultant B,2025-04-19,Overdue,Diabetes A1C Test,29.0
+F00150,PT0088,P017,Consultant D,2025-04-01,Completed,Post-Discharge Follow-up,14.0
+F00151,PT0326,P013,Consultant E,2025-06-17,Completed,Preventive Screening,9.0
+F00152,PT0395,P018,Consultant A,2025-01-30,Overdue,Annual Wellness Visit,23.0
+F00153,PT0396,P020,Consultant E,2025-04-04,Completed,Diabetes A1C Test,11.0
+F00154,PT0037,P025,Consultant D,2025-05-04,Pending,Annual Wellness Visit,
+F00155,PT0329,P018,Consultant A,2025-07-19,Completed,Post-Discharge Follow-up,7.0
+F00156,PT0365,P009,Consultant C,2025-01-04,Overdue,Medication Adherence,40.0
+F00157,PT0361,P021,Consultant C,2025-10-15,Completed,Preventive Screening,13.0
+F00158,PT0292,P017,Consultant A,2025-02-16,Pending,Annual Wellness Visit,
+F00159,PT0364,P017,Consultant E,2025-04-02,Completed,Medication Adherence,1.0
+F00160,PT0035,P018,Consultant A,2025-06-11,Overdue,Diabetes A1C Test,18.0
+F00161,PT0307,P001,Consultant A,2025-07-05,Completed,Diabetes A1C Test,12.0
+F00162,PT0135,P019,Consultant D,2025-01-28,Overdue,Post-Discharge Follow-up,42.0
+F00163,PT0420,P016,Consultant A,2025-08-25,Completed,Annual Wellness Visit,1.0
+F00164,PT0141,P005,Consultant E,2025-06-10,Pending,Preventive Screening,
+F00165,PT0382,P011,Consultant C,2025-12-25,Completed,Preventive Screening,8.0
+F00166,PT0221,P003,Consultant E,2025-06-09,Completed,Post-Discharge Follow-up,9.0
+F00167,PT0418,P011,Consultant C,2025-04-27,Pending,Preventive Screening,
+F00168,PT0400,P007,Consultant E,2025-08-28,Completed,Medication Adherence,10.0
+F00169,PT0293,P003,Consultant B,2025-07-31,Completed,Blood Pressure Follow-up,10.0
+F00170,PT0325,P014,Consultant C,2025-08-30,Completed,Annual Wellness Visit,5.0
+F00171,PT0462,P007,Consultant A,2025-11-16,Completed,Preventive Screening,12.0
+F00172,PT0321,P011,Consultant D,2025-04-14,Completed,Blood Pressure Follow-up,3.0
+F00173,PT0387,P004,Consultant A,2025-04-20,Pending,Preventive Screening,
+F00174,PT0286,P011,Consultant A,2025-05-13,Pending,Blood Pressure Follow-up,
+F00175,PT0449,P013,Consultant E,2025-12-06,Completed,Post-Discharge Follow-up,6.0
+F00176,PT0440,P025,Consultant B,2025-02-05,Completed,Medication Adherence,11.0
+F00177,PT0248,P018,Consultant C,2025-08-13,Overdue,Blood Pressure Follow-up,21.0
+F00178,PT0174,P017,Consultant B,2025-06-22,Completed,Diabetes A1C Test,14.0
+F00179,PT0143,P016,Consultant D,2025-05-20,Completed,Post-Discharge Follow-up,1.0
+F00180,PT0483,P021,Consultant D,2025-08-18,Completed,Diabetes A1C Test,12.0
+F00181,PT0096,P014,Consultant C,2025-06-03,Completed,Post-Discharge Follow-up,4.0
+F00182,PT0285,P024,Consultant C,2025-04-01,Completed,Blood Pressure Follow-up,9.0
+F00183,PT0141,P005,Consultant D,2025-11-19,Pending,Blood Pressure Follow-up,
+F00184,PT0275,P022,Consultant E,2025-01-25,Completed,Blood Pressure Follow-up,3.0
+F00185,PT0133,P008,Consultant D,2025-05-22,Completed,Preventive Screening,8.0
+F00186,PT0410,P008,Consultant D,2025-11-14,Completed,Blood Pressure Follow-up,6.0
+F00187,PT0496,P004,Consultant D,2025-03-23,Completed,Diabetes A1C Test,6.0
+F00188,PT0387,P004,Consultant A,2025-11-01,Completed,Annual Wellness Visit,12.0
+F00189,PT0181,P020,Consultant C,2025-02-24,Completed,Annual Wellness Visit,6.0
+F00190,PT0101,P011,Consultant C,2025-01-15,Completed,Preventive Screening,12.0
+F00191,PT0311,P023,Consultant B,2025-02-21,Overdue,Annual Wellness Visit,18.0
+F00192,PT0039,P014,Consultant E,2025-07-18,Overdue,Annual Wellness Visit,29.0
+F00193,PT0443,P020,Consultant A,2025-03-14,Completed,Blood Pressure Follow-up,11.0
+F00194,PT0176,P001,Consultant D,2025-12-16,Pending,Medication Adherence,
+F00195,PT0448,P017,Consultant B,2025-03-28,Completed,Preventive Screening,12.0
+F00196,PT0492,P017,Consultant E,2025-07-09,Completed,Diabetes A1C Test,12.0
+F00197,PT0242,P008,Consultant A,2025-12-16,Completed,Diabetes A1C Test,5.0
+F00198,PT0426,P008,Consultant A,2025-12-08,Overdue,Diabetes A1C Test,43.0
+F00199,PT0307,P001,Consultant E,2025-07-02,Completed,Annual Wellness Visit,6.0
+F00200,PT0051,P023,Consultant D,2025-12-25,Completed,Annual Wellness Visit,14.0
+F00201,PT0020,P009,Consultant C,2025-04-20,Completed,Preventive Screening,2.0
+F00202,PT0443,P020,Consultant C,2025-12-02,Overdue,Preventive Screening,44.0
+F00203,PT0229,P008,Consultant C,2025-08-14,Pending,Preventive Screening,
+F00204,PT0247,P003,Consultant A,2025-08-13,Overdue,Blood Pressure Follow-up,25.0
+F00205,PT0001,P009,Consultant D,2025-02-21,Completed,Medication Adherence,14.0
+F00206,PT0432,P006,Consultant B,2025-08-26,Pending,Post-Discharge Follow-up,
+F00207,PT0314,P003,Consultant E,2025-12-12,Completed,Blood Pressure Follow-up,6.0
+F00208,PT0173,P021,Consultant A,2025-01-25,Completed,Annual Wellness Visit,4.0
+F00209,PT0068,P012,Consultant E,2025-04-21,Overdue,Blood Pressure Follow-up,24.0
+F00210,PT0324,P010,Consultant A,2025-04-15,Pending,Preventive Screening,
+F00211,PT0261,P013,Consultant A,2025-05-23,Overdue,Blood Pressure Follow-up,18.0
+F00212,PT0419,P024,Consultant B,2025-08-08,Completed,Annual Wellness Visit,1.0
+F00213,PT0460,P022,Consultant C,2025-02-02,Completed,Annual Wellness Visit,12.0
+F00214,PT0345,P005,Consultant E,2025-02-18,Completed,Diabetes A1C Test,11.0
+F00215,PT0140,P021,Consultant E,2025-11-12,Overdue,Diabetes A1C Test,25.0
+F00216,PT0159,P023,Consultant C,2025-05-05,Overdue,Blood Pressure Follow-up,26.0
+F00217,PT0188,P007,Consultant C,2025-03-17,Pending,Annual Wellness Visit,
+F00218,PT0297,P003,Consultant A,2025-01-31,Completed,Medication Adherence,2.0
+F00219,PT0177,P002,Consultant E,2025-01-07,Overdue,Preventive Screening,33.0
+F00220,PT0013,P015,Consultant D,2025-10-08,Completed,Annual Wellness Visit,10.0
+F00221,PT0178,P022,Consultant D,2025-09-02,Completed,Blood Pressure Follow-up,7.0
+F00222,PT0449,P013,Consultant B,2025-09-03,Completed,Post-Discharge Follow-up,12.0
+F00223,PT0209,P007,Consultant B,2025-04-22,Completed,Preventive Screening,11.0
+F00224,PT0119,P009,Consultant C,2025-06-07,Completed,Post-Discharge Follow-up,14.0
+F00225,PT0045,P009,Consultant C,2025-04-26,Pending,Annual Wellness Visit,
+F00226,PT0106,P004,Consultant D,2025-07-13,Completed,Diabetes A1C Test,8.0
+F00227,PT0141,P005,Consultant B,2025-03-24,Completed,Preventive Screening,1.0
+F00228,PT0220,P016,Consultant A,2025-09-10,Completed,Diabetes A1C Test,1.0
+F00229,PT0225,P016,Consultant C,2025-03-08,Overdue,Medication Adherence,25.0
+F00230,PT0125,P006,Consultant D,2025-10-03,Completed,Blood Pressure Follow-up,2.0
+F00231,PT0166,P025,Consultant B,2025-12-05,Completed,Post-Discharge Follow-up,1.0
+F00232,PT0400,P007,Consultant B,2025-04-23,Pending,Diabetes A1C Test,
+F00233,PT0121,P024,Consultant A,2025-02-05,Completed,Annual Wellness Visit,14.0
+F00234,PT0413,P009,Consultant A,2025-10-20,Pending,Annual Wellness Visit,
+F00235,PT0221,P003,Consultant A,2025-07-02,Completed,Diabetes A1C Test,7.0
+F00236,PT0420,P016,Consultant E,2025-10-12,Completed,Medication Adherence,13.0
+F00237,PT0154,P012,Consultant A,2025-03-19,Completed,Annual Wellness Visit,4.0
+F00238,PT0489,P021,Consultant D,2025-04-23,Completed,Diabetes A1C Test,7.0
+F00239,PT0195,P006,Consultant C,2025-12-14,Completed,Blood Pressure Follow-up,1.0
+F00240,PT0186,P016,Consultant D,2025-06-21,Overdue,Post-Discharge Follow-up,44.0
+F00241,PT0252,P012,Consultant D,2025-06-15,Completed,Post-Discharge Follow-up,9.0
+F00242,PT0137,P007,Consultant B,2025-10-31,Overdue,Preventive Screening,17.0
+F00243,PT0378,P002,Consultant C,2025-03-27,Completed,Medication Adherence,7.0
+F00244,PT0382,P011,Consultant B,2025-08-03,Completed,Preventive Screening,14.0
+F00245,PT0093,P013,Consultant B,2025-01-05,Pending,Preventive Screening,
+F00246,PT0343,P003,Consultant C,2025-09-24,Completed,Diabetes A1C Test,6.0
+F00247,PT0066,P019,Consultant D,2025-01-13,Completed,Preventive Screening,8.0
+F00248,PT0055,P013,Consultant D,2025-02-28,Completed,Annual Wellness Visit,1.0
+F00249,PT0070,P024,Consultant B,2025-04-26,Pending,Preventive Screening,
+F00250,PT0394,P022,Consultant A,2025-04-03,Pending,Diabetes A1C Test,
+F00251,PT0474,P009,Consultant A,2025-11-28,Completed,Post-Discharge Follow-up,3.0
+F00252,PT0352,P015,Consultant B,2025-02-04,Pending,Blood Pressure Follow-up,
+F00253,PT0316,P016,Consultant A,2025-09-25,Overdue,Post-Discharge Follow-up,31.0
+F00254,PT0412,P020,Consultant A,2025-12-18,Overdue,Blood Pressure Follow-up,38.0
+F00255,PT0355,P009,Consultant A,2025-02-27,Completed,Post-Discharge Follow-up,7.0
+F00256,PT0164,P023,Consultant C,2025-06-20,Completed,Post-Discharge Follow-up,9.0
+F00257,PT0266,P020,Consultant E,2025-06-10,Completed,Post-Discharge Follow-up,12.0
+F00258,PT0067,P021,Consultant D,2025-03-27,Pending,Preventive Screening,
+F00259,PT0171,P018,Consultant D,2025-10-12,Pending,Post-Discharge Follow-up,
+F00260,PT0051,P023,Consultant C,2025-05-02,Completed,Medication Adherence,1.0
+F00261,PT0495,P012,Consultant E,2025-04-21,Completed,Annual Wellness Visit,13.0
+F00262,PT0324,P010,Consultant E,2025-03-21,Completed,Post-Discharge Follow-up,7.0
+F00263,PT0075,P007,Consultant B,2025-09-18,Overdue,Blood Pressure Follow-up,30.0
+F00264,PT0132,P001,Consultant A,2025-12-03,Completed,Annual Wellness Visit,5.0
+F00265,PT0146,P020,Consultant B,2025-09-02,Overdue,Diabetes A1C Test,19.0
+F00266,PT0166,P025,Consultant E,2025-04-20,Completed,Post-Discharge Follow-up,3.0
+F00267,PT0323,P004,Consultant B,2025-03-11,Completed,Preventive Screening,3.0
+F00268,PT0410,P008,Consultant C,2025-02-15,Overdue,Blood Pressure Follow-up,16.0
+F00269,PT0276,P018,Consultant B,2025-03-09,Completed,Preventive Screening,5.0
+F00270,PT0224,P016,Consultant A,2025-02-03,Overdue,Medication Adherence,38.0
+F00271,PT0148,P014,Consultant C,2025-10-23,Overdue,Post-Discharge Follow-up,45.0
+F00272,PT0146,P020,Consultant A,2025-12-11,Pending,Diabetes A1C Test,
+F00273,PT0160,P005,Consultant A,2025-03-07,Pending,Annual Wellness Visit,
+F00274,PT0019,P022,Consultant C,2025-12-23,Completed,Diabetes A1C Test,1.0
+F00275,PT0365,P009,Consultant B,2025-08-13,Completed,Medication Adherence,3.0
+F00276,PT0106,P004,Consultant A,2025-05-05,Completed,Blood Pressure Follow-up,3.0
+F00277,PT0177,P002,Consultant A,2025-03-08,Pending,Post-Discharge Follow-up,
+F00278,PT0022,P018,Consultant A,2025-07-28,Completed,Blood Pressure Follow-up,6.0
+F00279,PT0272,P025,Consultant A,2025-06-26,Completed,Preventive Screening,1.0
+F00280,PT0373,P023,Consultant B,2025-08-14,Pending,Medication Adherence,
+F00281,PT0151,P025,Consultant E,2025-02-19,Completed,Post-Discharge Follow-up,7.0
+F00282,PT0247,P003,Consultant A,2025-12-17,Completed,Annual Wellness Visit,3.0
+F00283,PT0235,P001,Consultant E,2025-02-15,Pending,Medication Adherence,
+F00284,PT0156,P013,Consultant A,2025-08-29,Pending,Blood Pressure Follow-up,
+F00285,PT0279,P024,Consultant A,2025-03-23,Completed,Post-Discharge Follow-up,10.0
+F00286,PT0460,P022,Consultant E,2025-04-22,Pending,Annual Wellness Visit,
+F00287,PT0310,P009,Consultant C,2025-05-07,Overdue,Preventive Screening,15.0
+F00288,PT0098,P025,Consultant A,2025-11-14,Completed,Medication Adherence,5.0
+F00289,PT0300,P016,Consultant E,2025-02-11,Completed,Diabetes A1C Test,3.0
+F00290,PT0351,P001,Consultant D,2025-01-08,Overdue,Post-Discharge Follow-up,28.0
+F00291,PT0379,P005,Consultant E,2025-07-08,Completed,Medication Adherence,7.0
+F00292,PT0268,P025,Consultant D,2025-08-24,Pending,Annual Wellness Visit,
+F00293,PT0467,P012,Consultant D,2025-03-20,Completed,Annual Wellness Visit,12.0
+F00294,PT0225,P016,Consultant D,2025-07-05,Completed,Blood Pressure Follow-up,13.0
+F00295,PT0415,P013,Consultant C,2025-05-11,Completed,Blood Pressure Follow-up,10.0
+F00296,PT0414,P019,Consultant D,2025-08-09,Pending,Medication Adherence,
+F00297,PT0361,P021,Consultant C,2025-11-06,Overdue,Diabetes A1C Test,36.0
+F00298,PT0170,P023,Consultant E,2025-08-02,Pending,Blood Pressure Follow-up,
+F00299,PT0279,P024,Consultant E,2025-07-12,Completed,Diabetes A1C Test,11.0
+F00300,PT0215,P014,Consultant B,2025-07-17,Completed,Diabetes A1C Test,3.0
+F00301,PT0118,P011,Consultant A,2025-02-15,Completed,Blood Pressure Follow-up,14.0
+F00302,PT0155,P010,Consultant B,2025-07-30,Overdue,Preventive Screening,23.0
+F00303,PT0042,P019,Consultant C,2025-12-02,Completed,Post-Discharge Follow-up,14.0
+F00304,PT0074,P017,Consultant C,2025-12-11,Pending,Diabetes A1C Test,
+F00305,PT0436,P008,Consultant E,2025-11-22,Completed,Annual Wellness Visit,9.0
+F00306,PT0096,P014,Consultant E,2025-12-18,Completed,Post-Discharge Follow-up,8.0
+F00307,PT0126,P005,Consultant D,2025-03-17,Completed,Preventive Screening,10.0
+F00308,PT0272,P025,Consultant A,2025-12-03,Completed,Post-Discharge Follow-up,5.0
+F00309,PT0229,P008,Consultant C,2025-04-23,Completed,Diabetes A1C Test,7.0
+F00310,PT0404,P020,Consultant B,2025-03-10,Completed,Preventive Screening,13.0
+F00311,PT0434,P016,Consultant D,2025-04-06,Overdue,Blood Pressure Follow-up,24.0
+F00312,PT0270,P020,Consultant C,2025-09-30,Pending,Diabetes A1C Test,
+F00313,PT0335,P008,Consultant B,2025-01-18,Completed,Preventive Screening,5.0
+F00314,PT0353,P015,Consultant C,2025-12-09,Completed,Post-Discharge Follow-up,2.0
+F00315,PT0263,P009,Consultant C,2025-05-17,Completed,Blood Pressure Follow-up,1.0
+F00316,PT0393,P024,Consultant D,2025-12-20,Overdue,Post-Discharge Follow-up,39.0
+F00317,PT0113,P015,Consultant D,2025-06-19,Pending,Medication Adherence,
+F00318,PT0036,P013,Consultant C,2025-11-22,Completed,Blood Pressure Follow-up,12.0
+F00319,PT0053,P004,Consultant B,2025-08-12,Overdue,Blood Pressure Follow-up,26.0
+F00320,PT0290,P022,Consultant C,2025-07-21,Completed,Medication Adherence,14.0
+F00321,PT0284,P014,Consultant E,2025-07-15,Overdue,Annual Wellness Visit,34.0
+F00322,PT0379,P005,Consultant B,2025-02-10,Completed,Diabetes A1C Test,5.0
+F00323,PT0318,P023,Consultant A,2025-10-02,Completed,Preventive Screening,6.0
+F00324,PT0047,P017,Consultant C,2025-11-13,Overdue,Blood Pressure Follow-up,33.0
+F00325,PT0305,P004,Consultant C,2025-04-05,Completed,Medication Adherence,14.0
+F00326,PT0471,P012,Consultant C,2025-10-22,Completed,Medication Adherence,6.0
+F00327,PT0388,P013,Consultant D,2025-04-04,Completed,Annual Wellness Visit,14.0
+F00328,PT0147,P019,Consultant A,2025-08-21,Overdue,Blood Pressure Follow-up,22.0
+F00329,PT0480,P019,Consultant E,2025-03-02,Completed,Blood Pressure Follow-up,6.0
+F00330,PT0241,P006,Consultant C,2025-01-27,Completed,Preventive Screening,2.0
+F00331,PT0394,P022,Consultant E,2025-10-26,Overdue,Diabetes A1C Test,35.0
+F00332,PT0238,P006,Consultant D,2025-03-01,Completed,Blood Pressure Follow-up,3.0
+F00333,PT0453,P008,Consultant C,2025-04-20,Pending,Preventive Screening,
+F00334,PT0013,P015,Consultant D,2025-10-18,Pending,Medication Adherence,
+F00335,PT0332,P019,Consultant D,2025-04-26,Completed,Annual Wellness Visit,13.0
+F00336,PT0429,P013,Consultant A,2025-01-16,Overdue,Post-Discharge Follow-up,36.0
+F00337,PT0223,P006,Consultant A,2025-09-11,Completed,Post-Discharge Follow-up,12.0
+F00338,PT0196,P015,Consultant B,2025-03-14,Pending,Annual Wellness Visit,
+F00339,PT0195,P006,Consultant E,2025-08-17,Completed,Annual Wellness Visit,12.0
+F00340,PT0306,P014,Consultant C,2025-06-12,Overdue,Diabetes A1C Test,32.0
+F00341,PT0148,P014,Consultant C,2025-04-01,Completed,Medication Adherence,14.0
+F00342,PT0184,P009,Consultant D,2025-05-13,Overdue,Blood Pressure Follow-up,31.0
+F00343,PT0332,P019,Consultant D,2025-01-25,Pending,Annual Wellness Visit,
+F00344,PT0073,P011,Consultant B,2025-11-28,Completed,Preventive Screening,11.0
+F00345,PT0346,P015,Consultant D,2025-06-24,Completed,Preventive Screening,9.0
+F00346,PT0416,P001,Consultant B,2025-08-16,Pending,Medication Adherence,
+F00347,PT0090,P024,Consultant D,2025-07-24,Completed,Preventive Screening,10.0
+F00348,PT0321,P011,Consultant B,2025-08-28,Completed,Annual Wellness Visit,4.0
+F00349,PT0469,P016,Consultant A,2025-11-19,Completed,Preventive Screening,1.0
+F00350,PT0076,P020,Consultant D,2025-10-02,Completed,Annual Wellness Visit,3.0
+F00351,PT0092,P019,Consultant C,2025-11-29,Completed,Post-Discharge Follow-up,6.0
+F00352,PT0267,P020,Consultant A,2025-01-19,Pending,Annual Wellness Visit,
+F00353,PT0361,P021,Consultant B,2025-03-07,Overdue,Annual Wellness Visit,30.0
+F00354,PT0084,P023,Consultant D,2025-12-06,Completed,Diabetes A1C Test,6.0
+F00355,PT0300,P016,Consultant E,2025-06-04,Completed,Diabetes A1C Test,1.0
+F00356,PT0037,P025,Consultant A,2025-04-22,Overdue,Medication Adherence,37.0
+F00357,PT0157,P019,Consultant A,2025-09-11,Completed,Diabetes A1C Test,11.0
+F00358,PT0037,P025,Consultant A,2025-04-12,Overdue,Medication Adherence,21.0
+F00359,PT0046,P009,Consultant B,2025-09-23,Completed,Medication Adherence,6.0
+F00360,PT0170,P023,Consultant A,2025-11-04,Completed,Preventive Screening,12.0
+F00361,PT0024,P002,Consultant D,2025-05-07,Completed,Blood Pressure Follow-up,12.0
+F00362,PT0383,P007,Consultant E,2025-06-30,Completed,Preventive Screening,6.0
+F00363,PT0245,P006,Consultant B,2025-03-17,Pending,Diabetes A1C Test,
+F00364,PT0234,P020,Consultant D,2025-04-27,Completed,Preventive Screening,12.0
+F00365,PT0234,P020,Consultant E,2025-11-08,Completed,Diabetes A1C Test,9.0
+F00366,PT0037,P025,Consultant D,2025-12-20,Completed,Preventive Screening,6.0
+F00367,PT0328,P010,Consultant B,2025-07-01,Pending,Diabetes A1C Test,
+F00368,PT0208,P002,Consultant D,2025-02-14,Completed,Post-Discharge Follow-up,7.0
+F00369,PT0305,P004,Consultant D,2025-07-23,Completed,Annual Wellness Visit,1.0
+F00370,PT0069,P022,Consultant D,2025-01-24,Overdue,Post-Discharge Follow-up,32.0
+F00371,PT0296,P006,Consultant D,2025-03-03,Completed,Post-Discharge Follow-up,10.0
+F00372,PT0183,P020,Consultant B,2025-07-15,Pending,Annual Wellness Visit,
+F00373,PT0193,P016,Consultant A,2025-03-21,Completed,Medication Adherence,8.0
+F00374,PT0289,P015,Consultant E,2025-04-24,Completed,Post-Discharge Follow-up,11.0
+F00375,PT0456,P025,Consultant B,2025-12-28,Pending,Annual Wellness Visit,
+F00376,PT0331,P015,Consultant D,2025-12-29,Overdue,Blood Pressure Follow-up,30.0
+F00377,PT0349,P015,Consultant D,2025-09-02,Completed,Diabetes A1C Test,5.0
+F00378,PT0043,P013,Consultant C,2025-03-09,Completed,Diabetes A1C Test,13.0
+F00379,PT0126,P005,Consultant B,2025-03-14,Completed,Diabetes A1C Test,4.0
+F00380,PT0169,P002,Consultant A,2025-11-21,Overdue,Annual Wellness Visit,31.0
+F00381,PT0177,P002,Consultant C,2025-05-10,Pending,Diabetes A1C Test,
+F00382,PT0077,P021,Consultant E,2025-03-20,Completed,Preventive Screening,11.0
+F00383,PT0500,P006,Consultant B,2025-04-02,Pending,Preventive Screening,
+F00384,PT0211,P019,Consultant A,2025-07-13,Overdue,Diabetes A1C Test,27.0
+F00385,PT0059,P018,Consultant E,2025-06-22,Pending,Diabetes A1C Test,
+F00386,PT0463,P016,Consultant D,2025-05-05,Completed,Preventive Screening,1.0
+F00387,PT0473,P013,Consultant D,2025-05-06,Pending,Annual Wellness Visit,
+F00388,PT0457,P006,Consultant E,2025-01-29,Overdue,Blood Pressure Follow-up,18.0
+F00389,PT0173,P021,Consultant D,2025-05-22,Completed,Annual Wellness Visit,13.0
+F00390,PT0383,P007,Consultant A,2025-09-06,Pending,Preventive Screening,
+F00391,PT0355,P009,Consultant E,2025-06-06,Completed,Annual Wellness Visit,14.0
+F00392,PT0384,P016,Consultant C,2025-03-18,Pending,Annual Wellness Visit,
+F00393,PT0432,P006,Consultant B,2025-07-17,Overdue,Diabetes A1C Test,17.0
+F00394,PT0150,P020,Consultant E,2025-05-27,Completed,Preventive Screening,1.0
+F00395,PT0074,P017,Consultant D,2025-12-03,Completed,Blood Pressure Follow-up,10.0
+F00396,PT0486,P011,Consultant C,2025-09-01,Completed,Annual Wellness Visit,6.0
+F00397,PT0123,P025,Consultant E,2025-02-07,Completed,Diabetes A1C Test,5.0
+F00398,PT0220,P016,Consultant A,2025-07-08,Overdue,Annual Wellness Visit,36.0
+F00399,PT0117,P019,Consultant C,2025-02-06,Completed,Annual Wellness Visit,12.0
+F00400,PT0417,P012,Consultant C,2025-06-18,Completed,Medication Adherence,11.0
+F00401,PT0412,P020,Consultant A,2025-10-23,Completed,Preventive Screening,10.0
+F00402,PT0184,P009,Consultant E,2025-06-14,Completed,Medication Adherence,4.0
+F00403,PT0418,P011,Consultant B,2025-01-31,Completed,Medication Adherence,6.0
+F00404,PT0475,P010,Consultant B,2025-01-10,Pending,Blood Pressure Follow-up,
+F00405,PT0177,P002,Consultant A,2025-02-06,Completed,Post-Discharge Follow-up,3.0
+F00406,PT0009,P019,Consultant A,2025-03-11,Overdue,Preventive Screening,30.0
+F00407,PT0212,P007,Consultant B,2025-06-07,Pending,Annual Wellness Visit,
+F00408,PT0261,P013,Consultant B,2025-08-09,Overdue,Post-Discharge Follow-up,33.0
+F00409,PT0191,P022,Consultant E,2025-11-28,Completed,Medication Adherence,9.0
+F00410,PT0490,P008,Consultant E,2025-08-31,Completed,Diabetes A1C Test,10.0
+F00411,PT0345,P005,Consultant D,2025-09-05,Completed,Diabetes A1C Test,7.0
+F00412,PT0273,P004,Consultant B,2025-03-09,Completed,Medication Adherence,10.0
+F00413,PT0161,P018,Consultant A,2025-08-24,Pending,Blood Pressure Follow-up,
+F00414,PT0243,P015,Consultant E,2025-10-01,Pending,Post-Discharge Follow-up,
+F00415,PT0439,P020,Consultant D,2025-06-30,Completed,Diabetes A1C Test,9.0
+F00416,PT0211,P019,Consultant B,2025-11-20,Pending,Preventive Screening,
+F00417,PT0395,P018,Consultant C,2025-04-14,Completed,Annual Wellness Visit,12.0
+F00418,PT0335,P008,Consultant D,2025-06-18,Completed,Blood Pressure Follow-up,11.0
+F00419,PT0068,P012,Consultant E,2025-11-23,Completed,Blood Pressure Follow-up,9.0
+F00420,PT0051,P023,Consultant B,2025-01-24,Completed,Diabetes A1C Test,2.0
+F00421,PT0246,P020,Consultant C,2025-01-13,Completed,Blood Pressure Follow-up,2.0
+F00422,PT0212,P007,Consultant C,2025-05-25,Completed,Post-Discharge Follow-up,7.0
+F00423,PT0311,P023,Consultant C,2025-09-03,Completed,Annual Wellness Visit,13.0
+F00424,PT0347,P011,Consultant A,2025-03-13,Pending,Medication Adherence,
+F00425,PT0379,P005,Consultant D,2025-06-06,Overdue,Blood Pressure Follow-up,29.0
+F00426,PT0111,P006,Consultant D,2025-09-12,Completed,Medication Adherence,13.0
+F00427,PT0333,P016,Consultant E,2025-08-19,Completed,Blood Pressure Follow-up,8.0
+F00428,PT0205,P020,Consultant D,2025-04-14,Overdue,Medication Adherence,17.0
+F00429,PT0272,P025,Consultant A,2025-05-12,Overdue,Blood Pressure Follow-up,28.0
+F00430,PT0104,P013,Consultant B,2025-06-30,Completed,Blood Pressure Follow-up,7.0
+F00431,PT0192,P005,Consultant D,2025-04-12,Pending,Annual Wellness Visit,
+F00432,PT0167,P006,Consultant C,2025-10-17,Completed,Medication Adherence,7.0
+F00433,PT0289,P015,Consultant D,2025-02-10,Completed,Annual Wellness Visit,8.0
+F00434,PT0342,P024,Consultant C,2025-03-12,Overdue,Post-Discharge Follow-up,33.0
+F00435,PT0358,P013,Consultant B,2025-06-14,Pending,Diabetes A1C Test,
+F00436,PT0374,P007,Consultant E,2025-08-27,Completed,Preventive Screening,6.0
+F00437,PT0027,P015,Consultant C,2025-02-26,Completed,Diabetes A1C Test,6.0
+F00438,PT0407,P005,Consultant D,2025-12-12,Completed,Diabetes A1C Test,8.0
+F00439,PT0150,P020,Consultant A,2025-06-10,Completed,Post-Discharge Follow-up,4.0
+F00440,PT0422,P006,Consultant E,2025-10-14,Completed,Post-Discharge Follow-up,9.0
+F00441,PT0112,P024,Consultant E,2025-07-21,Pending,Blood Pressure Follow-up,
+F00442,PT0244,P003,Consultant D,2025-05-07,Overdue,Blood Pressure Follow-up,28.0
+F00443,PT0129,P023,Consultant C,2025-05-30,Overdue,Preventive Screening,39.0
+F00444,PT0466,P009,Consultant C,2025-02-07,Completed,Blood Pressure Follow-up,12.0
+F00445,PT0319,P008,Consultant E,2025-11-05,Completed,Post-Discharge Follow-up,7.0
+F00446,PT0145,P005,Consultant B,2025-12-28,Completed,Blood Pressure Follow-up,10.0
+F00447,PT0320,P010,Consultant C,2025-04-26,Completed,Post-Discharge Follow-up,8.0
+F00448,PT0049,P013,Consultant D,2025-05-16,Overdue,Annual Wellness Visit,43.0
+F00449,PT0285,P024,Consultant E,2025-03-29,Completed,Diabetes A1C Test,11.0
+F00450,PT0384,P016,Consultant C,2025-09-14,Completed,Medication Adherence,10.0
+F00451,PT0359,P004,Consultant D,2025-04-22,Completed,Post-Discharge Follow-up,12.0
+F00452,PT0114,P024,Consultant E,2025-11-25,Pending,Post-Discharge Follow-up,
+F00453,PT0307,P001,Consultant A,2025-05-08,Completed,Diabetes A1C Test,5.0
+F00454,PT0146,P020,Consultant E,2025-08-17,Completed,Diabetes A1C Test,1.0
+F00455,PT0255,P014,Consultant A,2025-09-03,Completed,Annual Wellness Visit,3.0
+F00456,PT0217,P006,Consultant E,2025-06-28,Completed,Diabetes A1C Test,5.0
+F00457,PT0369,P018,Consultant D,2025-07-09,Completed,Blood Pressure Follow-up,12.0
+F00458,PT0155,P010,Consultant B,2025-03-06,Completed,Annual Wellness Visit,10.0
+F00459,PT0356,P016,Consultant C,2025-05-23,Completed,Post-Discharge Follow-up,1.0
+F00460,PT0471,P012,Consultant D,2025-02-02,Completed,Diabetes A1C Test,5.0
+F00461,PT0062,P001,Consultant B,2025-10-18,Pending,Annual Wellness Visit,
+F00462,PT0095,P014,Consultant B,2025-07-02,Pending,Annual Wellness Visit,
+F00463,PT0025,P008,Consultant B,2025-08-25,Completed,Blood Pressure Follow-up,2.0
+F00464,PT0402,P007,Consultant C,2025-09-28,Overdue,Preventive Screening,42.0
+F00465,PT0308,P015,Consultant C,2025-10-26,Completed,Blood Pressure Follow-up,4.0
+F00466,PT0243,P015,Consultant D,2025-01-02,Completed,Post-Discharge Follow-up,14.0
+F00467,PT0454,P007,Consultant A,2025-10-21,Overdue,Post-Discharge Follow-up,40.0
+F00468,PT0108,P004,Consultant C,2025-12-28,Completed,Blood Pressure Follow-up,2.0
+F00469,PT0193,P016,Consultant C,2025-12-23,Completed,Blood Pressure Follow-up,4.0
+F00470,PT0248,P018,Consultant A,2025-02-07,Completed,Diabetes A1C Test,4.0
+F00471,PT0428,P017,Consultant C,2025-01-25,Overdue,Diabetes A1C Test,32.0
+F00472,PT0093,P013,Consultant B,2025-07-28,Completed,Diabetes A1C Test,3.0
+F00473,PT0301,P009,Consultant B,2025-01-18,Overdue,Diabetes A1C Test,38.0
+F00474,PT0421,P020,Consultant C,2025-04-04,Completed,Blood Pressure Follow-up,8.0
+F00475,PT0201,P008,Consultant A,2025-01-10,Completed,Blood Pressure Follow-up,11.0
+F00476,PT0185,P007,Consultant E,2025-08-01,Completed,Post-Discharge Follow-up,8.0
+F00477,PT0445,P018,Consultant D,2025-10-04,Pending,Annual Wellness Visit,
+F00478,PT0118,P011,Consultant C,2025-12-30,Completed,Preventive Screening,13.0
+F00479,PT0194,P010,Consultant C,2025-07-15,Overdue,Post-Discharge Follow-up,33.0
+F00480,PT0435,P016,Consultant A,2025-11-28,Overdue,Preventive Screening,19.0
+F00481,PT0047,P017,Consultant C,2025-02-02,Overdue,Medication Adherence,29.0
+F00482,PT0297,P003,Consultant C,2025-04-17,Completed,Blood Pressure Follow-up,1.0
+F00483,PT0060,P016,Consultant E,2025-07-07,Completed,Annual Wellness Visit,4.0
+F00484,PT0184,P009,Consultant E,2025-11-09,Completed,Blood Pressure Follow-up,14.0
+F00485,PT0400,P007,Consultant B,2025-08-18,Completed,Blood Pressure Follow-up,6.0
+F00486,PT0292,P017,Consultant B,2025-04-12,Pending,Diabetes A1C Test,
+F00487,PT0433,P009,Consultant E,2025-04-30,Completed,Annual Wellness Visit,3.0
+F00488,PT0494,P001,Consultant C,2025-07-25,Completed,Post-Discharge Follow-up,3.0
+F00489,PT0301,P009,Consultant B,2025-01-06,Overdue,Diabetes A1C Test,21.0
+F00490,PT0067,P021,Consultant C,2025-07-29,Completed,Medication Adherence,4.0
+F00491,PT0325,P014,Consultant A,2025-12-10,Completed,Medication Adherence,12.0
+F00492,PT0375,P024,Consultant C,2025-01-06,Pending,Medication Adherence,
+F00493,PT0045,P009,Consultant D,2025-11-09,Overdue,Post-Discharge Follow-up,19.0
+F00494,PT0170,P023,Consultant C,2025-05-08,Completed,Preventive Screening,14.0
+F00495,PT0310,P009,Consultant C,2025-04-18,Completed,Annual Wellness Visit,5.0
+F00496,PT0480,P019,Consultant B,2025-10-25,Completed,Post-Discharge Follow-up,3.0
+F00497,PT0464,P003,Consultant D,2025-03-29,Pending,Diabetes A1C Test,
+F00498,PT0138,P015,Consultant B,2025-01-24,Completed,Diabetes A1C Test,5.0
+F00499,PT0311,P023,Consultant A,2025-10-25,Completed,Preventive Screening,8.0
+F00500,PT0072,P019,Consultant A,2025-02-16,Pending,Medication Adherence,
+F00501,PT0380,P025,Consultant B,2025-12-05,Pending,Diabetes A1C Test,
+F00502,PT0291,P010,Consultant A,2025-08-13,Completed,Preventive Screening,6.0
+F00503,PT0466,P009,Consultant C,2025-12-05,Completed,Post-Discharge Follow-up,14.0
+F00504,PT0202,P018,Consultant A,2025-09-01,Completed,Preventive Screening,13.0
+F00505,PT0282,P014,Consultant C,2025-05-14,Completed,Medication Adherence,8.0
+F00506,PT0443,P020,Consultant E,2025-04-04,Completed,Blood Pressure Follow-up,13.0
+F00507,PT0126,P005,Consultant E,2025-04-27,Completed,Post-Discharge Follow-up,6.0
+F00508,PT0094,P012,Consultant B,2025-12-13,Overdue,Medication Adherence,29.0
+F00509,PT0238,P006,Consultant E,2025-02-02,Completed,Diabetes A1C Test,6.0
+F00510,PT0276,P018,Consultant A,2025-10-27,Completed,Preventive Screening,10.0
+F00511,PT0169,P002,Consultant E,2025-05-25,Completed,Preventive Screening,7.0
+F00512,PT0300,P016,Consultant B,2025-05-07,Completed,Medication Adherence,9.0
+F00513,PT0243,P015,Consultant D,2025-10-21,Completed,Annual Wellness Visit,4.0
+F00514,PT0191,P022,Consultant A,2025-03-08,Pending,Annual Wellness Visit,
+F00515,PT0431,P008,Consultant A,2025-09-29,Completed,Medication Adherence,1.0
+F00516,PT0117,P019,Consultant B,2025-12-23,Overdue,Blood Pressure Follow-up,16.0
+F00517,PT0038,P016,Consultant D,2025-11-11,Overdue,Annual Wellness Visit,32.0
+F00518,PT0458,P007,Consultant A,2025-08-21,Pending,Annual Wellness Visit,
+F00519,PT0128,P005,Consultant C,2025-12-22,Overdue,Annual Wellness Visit,30.0
+F00520,PT0401,P024,Consultant B,2025-11-03,Pending,Diabetes A1C Test,
+F00521,PT0229,P008,Consultant E,2025-11-13,Completed,Blood Pressure Follow-up,10.0
+F00522,PT0231,P016,Consultant B,2025-11-03,Pending,Blood Pressure Follow-up,
+F00523,PT0310,P009,Consultant A,2025-09-10,Pending,Annual Wellness Visit,
+F00524,PT0364,P017,Consultant D,2025-07-18,Completed,Preventive Screening,3.0
+F00525,PT0426,P008,Consultant E,2025-08-21,Completed,Diabetes A1C Test,4.0
+F00526,PT0025,P008,Consultant C,2025-03-18,Completed,Diabetes A1C Test,6.0
+F00527,PT0363,P016,Consultant D,2025-12-14,Completed,Blood Pressure Follow-up,3.0
+F00528,PT0426,P008,Consultant C,2025-10-30,Pending,Preventive Screening,
+F00529,PT0109,P012,Consultant B,2025-01-01,Completed,Preventive Screening,4.0
+F00530,PT0156,P013,Consultant B,2025-05-29,Completed,Blood Pressure Follow-up,4.0
+F00531,PT0454,P007,Consultant A,2025-06-06,Completed,Post-Discharge Follow-up,14.0
+F00532,PT0261,P013,Consultant D,2025-09-18,Pending,Post-Discharge Follow-up,
+F00533,PT0089,P016,Consultant A,2025-05-19,Completed,Medication Adherence,6.0
+F00534,PT0206,P020,Consultant A,2025-07-11,Completed,Post-Discharge Follow-up,3.0
+F00535,PT0184,P009,Consultant E,2025-12-17,Pending,Blood Pressure Follow-up,
+F00536,PT0410,P008,Consultant C,2025-04-08,Completed,Preventive Screening,13.0
+F00537,PT0227,P012,Consultant E,2025-12-26,Completed,Diabetes A1C Test,5.0
+F00538,PT0005,P019,Consultant B,2025-03-23,Completed,Post-Discharge Follow-up,11.0
+F00539,PT0133,P008,Consultant D,2025-04-30,Pending,Blood Pressure Follow-up,
+F00540,PT0133,P008,Consultant D,2025-06-13,Completed,Diabetes A1C Test,8.0
+F00541,PT0490,P008,Consultant E,2025-03-20,Completed,Annual Wellness Visit,6.0
+F00542,PT0246,P020,Consultant C,2025-10-05,Completed,Annual Wellness Visit,7.0
+F00543,PT0353,P015,Consultant B,2025-01-15,Completed,Preventive Screening,10.0
+F00544,PT0250,P002,Consultant B,2025-03-19,Completed,Post-Discharge Follow-up,12.0
+F00545,PT0292,P017,Consultant C,2025-07-30,Completed,Diabetes A1C Test,2.0
+F00546,PT0277,P019,Consultant C,2025-06-11,Completed,Preventive Screening,10.0
+F00547,PT0248,P018,Consultant D,2025-04-30,Pending,Medication Adherence,
+F00548,PT0372,P006,Consultant B,2025-11-27,Completed,Medication Adherence,11.0
+F00549,PT0089,P016,Consultant C,2025-12-07,Completed,Diabetes A1C Test,10.0
+F00550,PT0140,P021,Consultant A,2025-06-21,Completed,Preventive Screening,7.0
+F00551,PT0469,P016,Consultant A,2025-11-27,Completed,Preventive Screening,9.0
+F00552,PT0360,P017,Consultant B,2025-04-15,Completed,Preventive Screening,2.0
+F00553,PT0208,P002,Consultant E,2025-01-21,Completed,Annual Wellness Visit,11.0
+F00554,PT0482,P006,Consultant B,2025-12-27,Completed,Diabetes A1C Test,9.0
+F00555,PT0216,P019,Consultant A,2025-04-01,Completed,Diabetes A1C Test,11.0
+F00556,PT0033,P021,Consultant B,2025-02-09,Completed,Blood Pressure Follow-up,14.0
+F00557,PT0004,P025,Consultant E,2025-12-06,Pending,Annual Wellness Visit,
+F00558,PT0108,P004,Consultant E,2025-03-20,Pending,Medication Adherence,
+F00559,PT0355,P009,Consultant D,2025-07-25,Completed,Blood Pressure Follow-up,9.0
+F00560,PT0349,P015,Consultant E,2025-02-26,Overdue,Post-Discharge Follow-up,18.0
+F00561,PT0116,P013,Consultant E,2025-01-30,Completed,Medication Adherence,9.0
+F00562,PT0255,P014,Consultant B,2025-12-11,Completed,Annual Wellness Visit,5.0
+F00563,PT0279,P024,Consultant B,2025-10-19,Completed,Post-Discharge Follow-up,7.0
+F00564,PT0120,P010,Consultant D,2025-11-23,Overdue,Post-Discharge Follow-up,30.0
+F00565,PT0379,P005,Consultant C,2025-09-24,Completed,Blood Pressure Follow-up,14.0
+F00566,PT0320,P010,Consultant D,2025-11-23,Pending,Medication Adherence,
+F00567,PT0367,P011,Consultant D,2025-06-09,Completed,Preventive Screening,14.0
+F00568,PT0084,P023,Consultant B,2025-04-22,Completed,Blood Pressure Follow-up,7.0
+F00569,PT0477,P017,Consultant A,2025-11-09,Pending,Diabetes A1C Test,
+F00570,PT0339,P007,Consultant D,2025-03-16,Pending,Diabetes A1C Test,
+F00571,PT0027,P015,Consultant A,2025-06-06,Completed,Preventive Screening,3.0
+F00572,PT0081,P024,Consultant B,2025-11-10,Completed,Blood Pressure Follow-up,5.0
+F00573,PT0335,P008,Consultant A,2025-05-25,Completed,Preventive Screening,13.0
+F00574,PT0298,P012,Consultant E,2025-12-25,Completed,Annual Wellness Visit,9.0
+F00575,PT0013,P015,Consultant E,2025-08-17,Completed,Diabetes A1C Test,14.0
+F00576,PT0208,P002,Consultant D,2025-10-29,Pending,Post-Discharge Follow-up,
+F00577,PT0336,P025,Consultant C,2025-10-22,Completed,Preventive Screening,10.0
+F00578,PT0462,P007,Consultant B,2025-09-21,Completed,Preventive Screening,11.0
+F00579,PT0044,P017,Consultant E,2025-01-11,Completed,Annual Wellness Visit,12.0
+F00580,PT0169,P002,Consultant D,2025-07-29,Completed,Annual Wellness Visit,7.0
+F00581,PT0144,P011,Consultant B,2025-12-28,Pending,Annual Wellness Visit,
+F00582,PT0115,P010,Consultant B,2025-03-24,Completed,Post-Discharge Follow-up,6.0
+F00583,PT0232,P007,Consultant D,2025-04-07,Completed,Annual Wellness Visit,9.0
+F00584,PT0048,P020,Consultant A,2025-06-17,Completed,Diabetes A1C Test,11.0
+F00585,PT0064,P022,Consultant B,2025-10-09,Completed,Preventive Screening,9.0
+F00586,PT0266,P020,Consultant E,2025-12-19,Completed,Diabetes A1C Test,6.0
+F00587,PT0076,P020,Consultant E,2025-03-29,Overdue,Preventive Screening,41.0
+F00588,PT0238,P006,Consultant E,2025-02-01,Pending,Annual Wellness Visit,
+F00589,PT0172,P014,Consultant D,2025-03-25,Completed,Medication Adherence,9.0
+F00590,PT0353,P015,Consultant B,2025-04-27,Pending,Diabetes A1C Test,
+F00591,PT0272,P025,Consultant B,2025-09-14,Pending,Post-Discharge Follow-up,
+F00592,PT0176,P001,Consultant B,2025-04-20,Overdue,Medication Adherence,36.0
+F00593,PT0226,P022,Consultant A,2025-09-16,Completed,Blood Pressure Follow-up,12.0
+F00594,PT0015,P002,Consultant E,2025-07-26,Completed,Diabetes A1C Test,11.0
+F00595,PT0209,P007,Consultant B,2025-08-11,Completed,Post-Discharge Follow-up,2.0
+F00596,PT0225,P016,Consultant A,2025-01-01,Completed,Annual Wellness Visit,13.0
+F00597,PT0212,P007,Consultant E,2025-03-22,Completed,Diabetes A1C Test,11.0
+F00598,PT0267,P020,Consultant E,2025-03-20,Overdue,Annual Wellness Visit,37.0
+F00599,PT0194,P010,Consultant E,2025-04-25,Pending,Blood Pressure Follow-up,
+F00600,PT0302,P019,Consultant E,2025-02-02,Overdue,Post-Discharge Follow-up,29.0
+F00601,PT0347,P011,Consultant A,2025-07-27,Completed,Medication Adherence,12.0
+F00602,PT0072,P019,Consultant A,2025-08-05,Completed,Preventive Screening,2.0
+F00603,PT0127,P020,Consultant E,2025-03-27,Pending,Annual Wellness Visit,
+F00604,PT0196,P015,Consultant E,2025-02-21,Completed,Preventive Screening,9.0
+F00605,PT0358,P013,Consultant B,2025-02-08,Pending,Post-Discharge Follow-up,
+F00606,PT0444,P015,Consultant D,2025-07-29,Completed,Annual Wellness Visit,10.0
+F00607,PT0016,P004,Consultant A,2025-06-30,Completed,Post-Discharge Follow-up,9.0
+F00608,PT0167,P006,Consultant E,2025-11-26,Completed,Diabetes A1C Test,14.0
+F00609,PT0286,P011,Consultant C,2025-12-05,Completed,Medication Adherence,5.0
+F00610,PT0399,P012,Consultant A,2025-03-19,Completed,Preventive Screening,11.0
+F00611,PT0410,P008,Consultant D,2025-10-01,Completed,Medication Adherence,6.0
+F00612,PT0047,P017,Consultant E,2025-07-01,Pending,Post-Discharge Follow-up,
+F00613,PT0482,P006,Consultant B,2025-06-15,Pending,Medication Adherence,
+F00614,PT0090,P024,Consultant E,2025-10-31,Completed,Post-Discharge Follow-up,10.0
+F00615,PT0235,P001,Consultant C,2025-06-16,Overdue,Diabetes A1C Test,20.0
+F00616,PT0272,P025,Consultant D,2025-11-18,Completed,Preventive Screening,11.0
+F00617,PT0137,P007,Consultant C,2025-03-11,Completed,Post-Discharge Follow-up,8.0
+F00618,PT0161,P018,Consultant D,2025-05-18,Overdue,Preventive Screening,15.0
+F00619,PT0487,P011,Consultant E,2025-07-30,Completed,Medication Adherence,13.0
+F00620,PT0473,P013,Consultant A,2025-08-13,Completed,Post-Discharge Follow-up,5.0
+F00621,PT0058,P024,Consultant A,2025-10-15,Completed,Annual Wellness Visit,8.0
+F00622,PT0479,P002,Consultant D,2025-06-07,Completed,Preventive Screening,10.0
+F00623,PT0272,P025,Consultant C,2025-10-14,Pending,Blood Pressure Follow-up,
+F00624,PT0236,P017,Consultant E,2025-05-26,Pending,Medication Adherence,
+F00625,PT0240,P013,Consultant B,2025-11-08,Completed,Post-Discharge Follow-up,9.0
+F00626,PT0398,P012,Consultant A,2025-07-30,Pending,Medication Adherence,
+F00627,PT0395,P018,Consultant D,2025-09-23,Completed,Preventive Screening,14.0
+F00628,PT0123,P025,Consultant E,2025-10-02,Completed,Post-Discharge Follow-up,7.0
+F00629,PT0237,P007,Consultant C,2025-10-27,Completed,Post-Discharge Follow-up,7.0
+F00630,PT0421,P020,Consultant C,2025-01-06,Completed,Post-Discharge Follow-up,5.0
+F00631,PT0083,P001,Consultant E,2025-07-21,Completed,Annual Wellness Visit,11.0
+F00632,PT0309,P011,Consultant A,2025-01-17,Completed,Diabetes A1C Test,3.0
+F00633,PT0426,P008,Consultant A,2025-07-23,Completed,Medication Adherence,8.0
+F00634,PT0227,P012,Consultant A,2025-01-10,Completed,Post-Discharge Follow-up,10.0
+F00635,PT0349,P015,Consultant C,2025-07-03,Completed,Post-Discharge Follow-up,9.0
+F00636,PT0176,P001,Consultant A,2025-10-12,Completed,Post-Discharge Follow-up,4.0
+F00637,PT0121,P024,Consultant A,2025-06-18,Completed,Medication Adherence,4.0
+F00638,PT0404,P020,Consultant E,2025-10-10,Completed,Diabetes A1C Test,14.0
+F00639,PT0208,P002,Consultant D,2025-05-15,Completed,Preventive Screening,12.0
+F00640,PT0267,P020,Consultant C,2025-08-01,Overdue,Diabetes A1C Test,32.0
+F00641,PT0423,P016,Consultant C,2025-01-07,Completed,Annual Wellness Visit,8.0
+F00642,PT0444,P015,Consultant C,2025-07-19,Completed,Preventive Screening,1.0
+F00643,PT0453,P008,Consultant E,2025-07-02,Completed,Preventive Screening,10.0
+F00644,PT0376,P004,Consultant D,2025-05-30,Completed,Annual Wellness Visit,6.0
+F00645,PT0434,P016,Consultant E,2025-04-09,Completed,Medication Adherence,13.0
+F00646,PT0273,P004,Consultant C,2025-08-10,Overdue,Medication Adherence,36.0
+F00647,PT0019,P022,Consultant D,2025-01-10,Completed,Preventive Screening,9.0
+F00648,PT0256,P002,Consultant B,2025-08-01,Completed,Preventive Screening,8.0
+F00649,PT0478,P009,Consultant A,2025-02-27,Pending,Preventive Screening,
+F00650,PT0149,P024,Consultant D,2025-07-10,Pending,Preventive Screening,
+F00651,PT0305,P004,Consultant C,2025-06-01,Completed,Blood Pressure Follow-up,4.0
+F00652,PT0142,P004,Consultant B,2025-11-04,Overdue,Post-Discharge Follow-up,23.0
+F00653,PT0200,P004,Consultant D,2025-05-21,Overdue,Preventive Screening,27.0
+F00654,PT0051,P023,Consultant E,2025-07-25,Completed,Blood Pressure Follow-up,7.0
+F00655,PT0237,P007,Consultant D,2025-03-14,Completed,Diabetes A1C Test,1.0
+F00656,PT0370,P004,Consultant E,2025-11-02,Completed,Medication Adherence,6.0
+F00657,PT0386,P005,Consultant C,2025-08-06,Overdue,Diabetes A1C Test,19.0
+F00658,PT0448,P017,Consultant B,2025-03-05,Completed,Post-Discharge Follow-up,14.0
+F00659,PT0045,P009,Consultant B,2025-11-22,Completed,Preventive Screening,4.0
+F00660,PT0433,P009,Consultant D,2025-01-16,Pending,Blood Pressure Follow-up,
+F00661,PT0017,P005,Consultant D,2025-06-05,Completed,Post-Discharge Follow-up,8.0
+F00662,PT0158,P004,Consultant C,2025-07-10,Completed,Post-Discharge Follow-up,13.0
+F00663,PT0249,P003,Consultant C,2025-03-29,Completed,Annual Wellness Visit,7.0
+F00664,PT0006,P011,Consultant B,2025-10-01,Pending,Diabetes A1C Test,
+F00665,PT0433,P009,Consultant A,2025-03-12,Completed,Blood Pressure Follow-up,8.0
+F00666,PT0152,P024,Consultant B,2025-02-22,Completed,Diabetes A1C Test,6.0
+F00667,PT0096,P014,Consultant E,2025-01-29,Pending,Annual Wellness Visit,
+F00668,PT0313,P019,Consultant D,2025-03-07,Pending,Preventive Screening,
+F00669,PT0256,P002,Consultant A,2025-08-30,Completed,Diabetes A1C Test,2.0
+F00670,PT0034,P003,Consultant B,2025-11-21,Overdue,Medication Adherence,35.0
+F00671,PT0187,P001,Consultant C,2025-10-02,Completed,Preventive Screening,7.0
+F00672,PT0172,P014,Consultant E,2025-06-27,Completed,Post-Discharge Follow-up,4.0
+F00673,PT0340,P009,Consultant C,2025-10-11,Completed,Blood Pressure Follow-up,11.0
+F00674,PT0422,P006,Consultant C,2025-03-29,Completed,Preventive Screening,10.0
+F00675,PT0223,P006,Consultant B,2025-12-31,Pending,Blood Pressure Follow-up,
+F00676,PT0406,P007,Consultant E,2025-06-17,Completed,Medication Adherence,2.0
+F00677,PT0125,P006,Consultant D,2025-02-04,Completed,Annual Wellness Visit,2.0
+F00678,PT0015,P002,Consultant E,2025-11-23,Completed,Annual Wellness Visit,1.0
+F00679,PT0244,P003,Consultant A,2025-05-13,Completed,Medication Adherence,10.0
+F00680,PT0101,P011,Consultant D,2025-04-28,Completed,Blood Pressure Follow-up,5.0
+F00681,PT0017,P005,Consultant B,2025-06-02,Completed,Medication Adherence,6.0
+F00682,PT0287,P020,Consultant C,2025-02-27,Overdue,Medication Adherence,38.0
+F00683,PT0352,P015,Consultant C,2025-12-26,Completed,Post-Discharge Follow-up,10.0
+F00684,PT0090,P024,Consultant C,2025-11-05,Completed,Diabetes A1C Test,5.0
+F00685,PT0236,P017,Consultant D,2025-09-19,Completed,Post-Discharge Follow-up,4.0
+F00686,PT0419,P024,Consultant A,2025-09-29,Completed,Diabetes A1C Test,4.0
+F00687,PT0405,P012,Consultant A,2025-12-19,Completed,Diabetes A1C Test,14.0
+F00688,PT0178,P022,Consultant E,2025-11-04,Completed,Diabetes A1C Test,11.0
+F00689,PT0316,P016,Consultant E,2025-08-31,Completed,Post-Discharge Follow-up,1.0
+F00690,PT0255,P014,Consultant E,2025-02-04,Completed,Blood Pressure Follow-up,3.0
+F00691,PT0265,P009,Consultant D,2025-10-06,Pending,Medication Adherence,
+F00692,PT0433,P009,Consultant E,2025-08-11,Completed,Diabetes A1C Test,5.0
+F00693,PT0347,P011,Consultant C,2025-04-03,Completed,Annual Wellness Visit,2.0
+F00694,PT0382,P011,Consultant D,2025-06-17,Completed,Preventive Screening,5.0
+F00695,PT0456,P025,Consultant B,2025-09-05,Completed,Post-Discharge Follow-up,6.0
+F00696,PT0339,P007,Consultant E,2025-02-24,Completed,Blood Pressure Follow-up,9.0
+F00697,PT0359,P004,Consultant B,2025-05-30,Completed,Blood Pressure Follow-up,8.0
+F00698,PT0063,P015,Consultant A,2025-09-03,Overdue,Medication Adherence,30.0
+F00699,PT0409,P013,Consultant B,2025-10-31,Pending,Medication Adherence,
+F00700,PT0499,P020,Consultant C,2025-04-25,Completed,Diabetes A1C Test,2.0
+F00701,PT0487,P011,Consultant B,2025-10-28,Pending,Post-Discharge Follow-up,
+F00702,PT0066,P019,Consultant D,2025-05-15,Completed,Blood Pressure Follow-up,7.0
+F00703,PT0217,P006,Consultant E,2025-10-27,Completed,Annual Wellness Visit,10.0
+F00704,PT0338,P009,Consultant A,2025-01-25,Pending,Post-Discharge Follow-up,
+F00705,PT0383,P007,Consultant D,2025-04-27,Completed,Post-Discharge Follow-up,6.0
+F00706,PT0090,P024,Consultant C,2025-03-25,Completed,Annual Wellness Visit,4.0
+F00707,PT0396,P020,Consultant E,2025-11-01,Pending,Medication Adherence,
+F00708,PT0447,P007,Consultant C,2025-05-28,Pending,Diabetes A1C Test,
+F00709,PT0120,P010,Consultant D,2025-05-22,Pending,Preventive Screening,
+F00710,PT0351,P001,Consultant E,2025-06-02,Overdue,Post-Discharge Follow-up,39.0
+F00711,PT0283,P025,Consultant E,2025-08-23,Pending,Post-Discharge Follow-up,
+F00712,PT0399,P012,Consultant E,2025-07-09,Completed,Medication Adherence,3.0
+F00713,PT0101,P011,Consultant E,2025-06-28,Completed,Post-Discharge Follow-up,12.0
+F00714,PT0027,P015,Consultant A,2025-10-31,Completed,Annual Wellness Visit,9.0
+F00715,PT0099,P017,Consultant D,2025-10-26,Completed,Medication Adherence,2.0
+F00716,PT0305,P004,Consultant E,2025-12-05,Pending,Preventive Screening,
+F00717,PT0489,P021,Consultant A,2025-03-12,Pending,Blood Pressure Follow-up,
+F00718,PT0250,P002,Consultant E,2025-08-20,Completed,Annual Wellness Visit,4.0
+F00719,PT0251,P019,Consultant E,2025-09-28,Completed,Blood Pressure Follow-up,6.0
+F00720,PT0442,P022,Consultant C,2025-02-20,Overdue,Blood Pressure Follow-up,23.0
+F00721,PT0310,P009,Consultant B,2025-08-06,Pending,Medication Adherence,
+F00722,PT0437,P017,Consultant B,2025-09-25,Pending,Medication Adherence,
+F00723,PT0221,P003,Consultant A,2025-04-04,Overdue,Preventive Screening,18.0
+F00724,PT0203,P024,Consultant B,2025-09-28,Completed,Post-Discharge Follow-up,1.0
+F00725,PT0360,P017,Consultant E,2025-02-28,Completed,Annual Wellness Visit,7.0
+F00726,PT0500,P006,Consultant D,2025-10-03,Completed,Annual Wellness Visit,10.0
+F00727,PT0146,P020,Consultant E,2025-01-06,Completed,Annual Wellness Visit,6.0
+F00728,PT0408,P012,Consultant E,2025-12-03,Pending,Preventive Screening,
+F00729,PT0283,P025,Consultant B,2025-02-23,Completed,Medication Adherence,14.0
+F00730,PT0230,P016,Consultant C,2025-06-11,Completed,Diabetes A1C Test,1.0
+F00731,PT0135,P019,Consultant D,2025-10-27,Completed,Diabetes A1C Test,7.0
+F00732,PT0146,P020,Consultant C,2025-02-15,Completed,Preventive Screening,13.0
+F00733,PT0452,P008,Consultant C,2025-09-16,Pending,Post-Discharge Follow-up,
+F00734,PT0244,P003,Consultant D,2025-01-07,Pending,Preventive Screening,
+F00735,PT0233,P008,Consultant D,2025-01-11,Completed,Preventive Screening,3.0
+F00736,PT0288,P009,Consultant A,2025-10-22,Pending,Diabetes A1C Test,
+F00737,PT0386,P005,Consultant A,2025-01-06,Pending,Diabetes A1C Test,
+F00738,PT0368,P019,Consultant B,2025-10-21,Overdue,Medication Adherence,32.0
+F00739,PT0229,P008,Consultant C,2025-06-28,Completed,Annual Wellness Visit,11.0
+F00740,PT0321,P011,Consultant A,2025-10-21,Completed,Annual Wellness Visit,7.0
+F00741,PT0232,P007,Consultant C,2025-10-01,Pending,Annual Wellness Visit,
+F00742,PT0431,P008,Consultant A,2025-01-22,Overdue,Blood Pressure Follow-up,37.0
+F00743,PT0163,P018,Consultant C,2025-04-19,Completed,Preventive Screening,3.0
+F00744,PT0275,P022,Consultant A,2025-06-25,Completed,Preventive Screening,7.0
+F00745,PT0469,P016,Consultant E,2025-09-12,Pending,Diabetes A1C Test,
+F00746,PT0065,P021,Consultant B,2025-08-14,Completed,Annual Wellness Visit,7.0
+F00747,PT0354,P013,Consultant E,2025-11-03,Completed,Medication Adherence,6.0
+F00748,PT0266,P020,Consultant C,2025-05-04,Completed,Post-Discharge Follow-up,4.0
+F00749,PT0420,P016,Consultant C,2025-10-06,Completed,Blood Pressure Follow-up,1.0
+F00750,PT0043,P013,Consultant D,2025-02-16,Overdue,Blood Pressure Follow-up,39.0
+F00751,PT0487,P011,Consultant D,2025-12-07,Completed,Diabetes A1C Test,5.0
+F00752,PT0378,P002,Consultant D,2025-07-12,Completed,Diabetes A1C Test,6.0
+F00753,PT0202,P018,Consultant B,2025-07-02,Completed,Blood Pressure Follow-up,10.0
+F00754,PT0481,P009,Consultant A,2025-02-21,Pending,Medication Adherence,
+F00755,PT0381,P016,Consultant E,2025-01-22,Completed,Preventive Screening,7.0
+F00756,PT0460,P022,Consultant B,2025-08-30,Completed,Medication Adherence,9.0
+F00757,PT0467,P012,Consultant B,2025-10-06,Completed,Post-Discharge Follow-up,1.0
+F00758,PT0007,P008,Consultant D,2025-07-29,Completed,Annual Wellness Visit,13.0
+F00759,PT0284,P014,Consultant C,2025-04-01,Completed,Post-Discharge Follow-up,4.0
+F00760,PT0244,P003,Consultant C,2025-05-12,Completed,Annual Wellness Visit,13.0
+F00761,PT0157,P019,Consultant D,2025-02-09,Pending,Annual Wellness Visit,
+F00762,PT0329,P018,Consultant D,2025-06-15,Overdue,Preventive Screening,34.0
+F00763,PT0311,P023,Consultant E,2025-11-22,Overdue,Blood Pressure Follow-up,25.0
+F00764,PT0314,P003,Consultant A,2025-07-11,Completed,Annual Wellness Visit,5.0
+F00765,PT0413,P009,Consultant E,2025-10-07,Completed,Annual Wellness Visit,11.0
+F00766,PT0417,P012,Consultant A,2025-05-16,Completed,Diabetes A1C Test,4.0
+F00767,PT0199,P018,Consultant D,2025-03-10,Completed,Post-Discharge Follow-up,4.0
+F00768,PT0451,P002,Consultant C,2025-12-13,Overdue,Blood Pressure Follow-up,23.0
+F00769,PT0018,P019,Consultant E,2025-04-28,Completed,Post-Discharge Follow-up,9.0
+F00770,PT0407,P005,Consultant A,2025-10-22,Completed,Medication Adherence,4.0
+F00771,PT0336,P025,Consultant D,2025-09-11,Completed,Medication Adherence,1.0
+F00772,PT0155,P010,Consultant E,2025-11-17,Completed,Preventive Screening,13.0
+F00773,PT0149,P024,Consultant B,2025-03-30,Overdue,Post-Discharge Follow-up,33.0
+F00774,PT0286,P011,Consultant C,2025-11-11,Completed,Post-Discharge Follow-up,14.0
+F00775,PT0005,P019,Consultant C,2025-06-29,Completed,Annual Wellness Visit,5.0
+F00776,PT0345,P005,Consultant C,2025-10-03,Overdue,Preventive Screening,22.0
+F00777,PT0229,P008,Consultant D,2025-03-05,Overdue,Medication Adherence,19.0
+F00778,PT0423,P016,Consultant A,2025-11-25,Completed,Medication Adherence,4.0
+F00779,PT0423,P016,Consultant E,2025-03-03,Pending,Annual Wellness Visit,
+F00780,PT0486,P011,Consultant C,2025-01-18,Pending,Diabetes A1C Test,
+F00781,PT0019,P022,Consultant E,2025-09-15,Completed,Post-Discharge Follow-up,4.0
+F00782,PT0088,P017,Consultant D,2025-04-16,Overdue,Post-Discharge Follow-up,31.0
+F00783,PT0105,P010,Consultant C,2025-09-20,Completed,Diabetes A1C Test,11.0
+F00784,PT0214,P016,Consultant B,2025-07-27,Pending,Blood Pressure Follow-up,
+F00785,PT0315,P021,Consultant D,2025-01-08,Pending,Blood Pressure Follow-up,
+F00786,PT0240,P013,Consultant A,2025-11-06,Completed,Annual Wellness Visit,12.0
+F00787,PT0018,P019,Consultant C,2025-04-09,Completed,Post-Discharge Follow-up,2.0
+F00788,PT0100,P005,Consultant D,2025-01-12,Pending,Diabetes A1C Test,
+F00789,PT0053,P004,Consultant B,2025-06-28,Completed,Blood Pressure Follow-up,7.0
+F00790,PT0130,P009,Consultant A,2025-05-15,Pending,Annual Wellness Visit,
+F00791,PT0366,P003,Consultant B,2025-04-30,Pending,Annual Wellness Visit,
+F00792,PT0215,P014,Consultant C,2025-08-19,Completed,Medication Adherence,12.0
+F00793,PT0332,P019,Consultant C,2025-02-03,Completed,Annual Wellness Visit,5.0
+F00794,PT0096,P014,Consultant D,2025-12-20,Completed,Post-Discharge Follow-up,12.0
+F00795,PT0290,P022,Consultant C,2025-02-21,Pending,Post-Discharge Follow-up,
+F00796,PT0452,P008,Consultant C,2025-05-03,Completed,Post-Discharge Follow-up,5.0
+F00797,PT0101,P011,Consultant E,2025-09-05,Completed,Preventive Screening,1.0
+F00798,PT0312,P009,Consultant B,2025-03-15,Completed,Blood Pressure Follow-up,2.0
+F00799,PT0080,P014,Consultant A,2025-10-28,Completed,Preventive Screening,8.0
+F00800,PT0044,P017,Consultant D,2025-03-19,Pending,Preventive Screening,
+F00801,PT0265,P009,Consultant E,2025-07-28,Completed,Diabetes A1C Test,5.0
+F00802,PT0409,P013,Consultant A,2025-09-11,Completed,Blood Pressure Follow-up,6.0
+F00803,PT0484,P012,Consultant B,2025-05-29,Pending,Annual Wellness Visit,
+F00804,PT0337,P008,Consultant B,2025-03-30,Completed,Medication Adherence,12.0
+F00805,PT0225,P016,Consultant E,2025-01-27,Completed,Annual Wellness Visit,9.0
+F00806,PT0041,P020,Consultant E,2025-08-09,Completed,Annual Wellness Visit,7.0
+F00807,PT0075,P007,Consultant B,2025-01-26,Pending,Medication Adherence,
+F00808,PT0425,P016,Consultant D,2025-08-18,Completed,Preventive Screening,9.0
+F00809,PT0166,P025,Consultant A,2025-03-19,Pending,Annual Wellness Visit,
+F00810,PT0240,P013,Consultant B,2025-07-20,Completed,Medication Adherence,6.0
+F00811,PT0367,P011,Consultant A,2025-10-20,Pending,Blood Pressure Follow-up,
+F00812,PT0475,P010,Consultant E,2025-01-16,Completed,Annual Wellness Visit,9.0
+F00813,PT0100,P005,Consultant E,2025-06-10,Completed,Annual Wellness Visit,8.0
+F00814,PT0083,P001,Consultant B,2025-03-11,Completed,Blood Pressure Follow-up,8.0
+F00815,PT0068,P012,Consultant A,2025-01-14,Overdue,Medication Adherence,33.0
+F00816,PT0208,P002,Consultant A,2025-04-08,Completed,Annual Wellness Visit,8.0
+F00817,PT0142,P004,Consultant B,2025-03-24,Pending,Annual Wellness Visit,
+F00818,PT0319,P008,Consultant D,2025-10-17,Completed,Annual Wellness Visit,9.0
+F00819,PT0207,P022,Consultant D,2025-02-08,Pending,Preventive Screening,
+F00820,PT0270,P020,Consultant B,2025-03-03,Completed,Annual Wellness Visit,3.0
+F00821,PT0296,P006,Consultant C,2025-06-11,Pending,Preventive Screening,
+F00822,PT0248,P018,Consultant D,2025-02-27,Pending,Medication Adherence,
+F00823,PT0467,P012,Consultant E,2025-02-05,Completed,Medication Adherence,3.0
+F00824,PT0195,P006,Consultant D,2025-05-12,Pending,Blood Pressure Follow-up,
+F00825,PT0096,P014,Consultant B,2025-04-26,Completed,Blood Pressure Follow-up,1.0
+F00826,PT0241,P006,Consultant B,2025-04-05,Completed,Blood Pressure Follow-up,13.0
+F00827,PT0253,P023,Consultant D,2025-01-08,Completed,Diabetes A1C Test,11.0
+F00828,PT0404,P020,Consultant E,2025-05-19,Completed,Annual Wellness Visit,4.0
+F00829,PT0246,P020,Consultant A,2025-10-26,Completed,Blood Pressure Follow-up,12.0
+F00830,PT0312,P009,Consultant D,2025-08-31,Completed,Diabetes A1C Test,14.0
+F00831,PT0456,P025,Consultant B,2025-12-12,Completed,Diabetes A1C Test,1.0
+F00832,PT0326,P013,Consultant C,2025-06-11,Completed,Annual Wellness Visit,11.0
+F00833,PT0141,P005,Consultant D,2025-07-29,Completed,Annual Wellness Visit,3.0
+F00834,PT0423,P016,Consultant E,2025-06-03,Pending,Preventive Screening,
+F00835,PT0420,P016,Consultant B,2025-05-19,Completed,Blood Pressure Follow-up,11.0
+F00836,PT0437,P017,Consultant C,2025-10-27,Pending,Post-Discharge Follow-up,
+F00837,PT0449,P013,Consultant A,2025-03-09,Completed,Annual Wellness Visit,7.0
+F00838,PT0024,P002,Consultant A,2025-06-13,Completed,Post-Discharge Follow-up,11.0
+F00839,PT0240,P013,Consultant A,2025-03-29,Completed,Medication Adherence,14.0
+F00840,PT0145,P005,Consultant C,2025-11-07,Completed,Post-Discharge Follow-up,7.0
+F00841,PT0138,P015,Consultant D,2025-10-12,Overdue,Medication Adherence,23.0
+F00842,PT0109,P012,Consultant E,2025-12-12,Pending,Medication Adherence,
+F00843,PT0344,P023,Consultant D,2025-01-31,Completed,Annual Wellness Visit,8.0
+F00844,PT0309,P011,Consultant C,2025-08-22,Completed,Blood Pressure Follow-up,5.0
+F00845,PT0127,P020,Consultant B,2025-08-13,Completed,Preventive Screening,12.0
+F00846,PT0414,P019,Consultant E,2025-02-26,Completed,Post-Discharge Follow-up,2.0
+F00847,PT0480,P019,Consultant E,2025-10-18,Completed,Diabetes A1C Test,5.0
+F00848,PT0112,P024,Consultant A,2025-01-26,Completed,Medication Adherence,5.0
+F00849,PT0009,P019,Consultant E,2025-04-14,Completed,Medication Adherence,12.0
+F00850,PT0075,P007,Consultant B,2025-04-12,Completed,Blood Pressure Follow-up,12.0
+F00851,PT0293,P003,Consultant E,2025-05-18,Overdue,Post-Discharge Follow-up,23.0
+F00852,PT0327,P008,Consultant A,2025-09-16,Completed,Diabetes A1C Test,8.0
+F00853,PT0393,P024,Consultant E,2025-07-30,Completed,Blood Pressure Follow-up,10.0
+F00854,PT0059,P018,Consultant B,2025-01-05,Completed,Diabetes A1C Test,3.0
+F00855,PT0430,P011,Consultant B,2025-09-09,Completed,Preventive Screening,3.0
+F00856,PT0197,P025,Consultant A,2025-07-03,Overdue,Blood Pressure Follow-up,19.0
+F00857,PT0276,P018,Consultant B,2025-01-02,Completed,Annual Wellness Visit,4.0
+F00858,PT0170,P023,Consultant E,2025-07-12,Completed,Diabetes A1C Test,9.0
+F00859,PT0414,P019,Consultant D,2025-08-21,Pending,Diabetes A1C Test,
+F00860,PT0269,P014,Consultant A,2025-01-02,Completed,Post-Discharge Follow-up,10.0
+F00861,PT0259,P003,Consultant E,2025-02-16,Completed,Annual Wellness Visit,13.0
+F00862,PT0193,P016,Consultant A,2025-01-12,Completed,Post-Discharge Follow-up,7.0
+F00863,PT0495,P012,Consultant A,2025-07-16,Overdue,Post-Discharge Follow-up,42.0
+F00864,PT0417,P012,Consultant B,2025-05-01,Pending,Diabetes A1C Test,
+F00865,PT0039,P014,Consultant B,2025-08-22,Pending,Preventive Screening,
+F00866,PT0376,P004,Consultant E,2025-10-23,Pending,Preventive Screening,
+F00867,PT0359,P004,Consultant E,2025-01-23,Completed,Medication Adherence,12.0
+F00868,PT0030,P008,Consultant C,2025-06-03,Completed,Post-Discharge Follow-up,13.0
+F00869,PT0363,P016,Consultant A,2025-10-08,Overdue,Medication Adherence,45.0
+F00870,PT0208,P002,Consultant D,2025-05-06,Completed,Annual Wellness Visit,5.0
+F00871,PT0068,P012,Consultant E,2025-09-21,Completed,Blood Pressure Follow-up,10.0
+F00872,PT0419,P024,Consultant B,2025-08-11,Pending,Annual Wellness Visit,
+F00873,PT0417,P012,Consultant B,2025-08-17,Overdue,Annual Wellness Visit,38.0
+F00874,PT0417,P012,Consultant A,2025-06-12,Overdue,Annual Wellness Visit,31.0
+F00875,PT0462,P007,Consultant E,2025-11-27,Pending,Blood Pressure Follow-up,
+F00876,PT0459,P020,Consultant C,2025-09-14,Pending,Diabetes A1C Test,
+F00877,PT0379,P005,Consultant C,2025-03-18,Pending,Annual Wellness Visit,
+F00878,PT0088,P017,Consultant A,2025-02-05,Completed,Blood Pressure Follow-up,5.0
+F00879,PT0414,P019,Consultant B,2025-05-23,Completed,Medication Adherence,13.0
+F00880,PT0319,P008,Consultant C,2025-07-12,Completed,Post-Discharge Follow-up,8.0
+F00881,PT0254,P001,Consultant C,2025-10-25,Completed,Preventive Screening,5.0
+F00882,PT0477,P017,Consultant D,2025-08-15,Completed,Diabetes A1C Test,7.0
+F00883,PT0439,P020,Consultant A,2025-01-30,Pending,Post-Discharge Follow-up,
+F00884,PT0491,P005,Consultant A,2025-03-13,Completed,Preventive Screening,11.0
+F00885,PT0410,P008,Consultant A,2025-12-19,Pending,Post-Discharge Follow-up,
+F00886,PT0185,P007,Consultant B,2025-09-20,Completed,Medication Adherence,3.0
+F00887,PT0306,P014,Consultant C,2025-01-01,Completed,Diabetes A1C Test,13.0
+F00888,PT0064,P022,Consultant B,2025-01-18,Overdue,Post-Discharge Follow-up,27.0
+F00889,PT0442,P022,Consultant D,2025-05-15,Completed,Preventive Screening,2.0
+F00890,PT0171,P018,Consultant D,2025-04-27,Completed,Blood Pressure Follow-up,3.0
+F00891,PT0179,P018,Consultant D,2025-06-09,Completed,Diabetes A1C Test,4.0
+F00892,PT0248,P018,Consultant C,2025-08-21,Overdue,Annual Wellness Visit,22.0
+F00893,PT0468,P008,Consultant B,2025-11-14,Completed,Annual Wellness Visit,2.0
+F00894,PT0266,P020,Consultant B,2025-10-10,Overdue,Preventive Screening,32.0
+F00895,PT0195,P006,Consultant A,2025-12-18,Completed,Medication Adherence,9.0
+F00896,PT0302,P019,Consultant B,2025-11-20,Overdue,Blood Pressure Follow-up,35.0
+F00897,PT0415,P013,Consultant C,2025-12-07,Completed,Medication Adherence,1.0
+F00898,PT0353,P015,Consultant A,2025-08-26,Completed,Post-Discharge Follow-up,1.0
+F00899,PT0318,P023,Consultant C,2025-08-07,Completed,Medication Adherence,1.0
+F00900,PT0269,P014,Consultant B,2025-10-15,Completed,Diabetes A1C Test,2.0
+F00901,PT0297,P003,Consultant A,2025-01-16,Completed,Annual Wellness Visit,8.0
+F00902,PT0082,P008,Consultant B,2025-04-13,Pending,Diabetes A1C Test,
+F00903,PT0119,P009,Consultant D,2025-02-05,Completed,Blood Pressure Follow-up,11.0
+F00904,PT0116,P013,Consultant C,2025-09-30,Completed,Preventive Screening,1.0
+F00905,PT0279,P024,Consultant D,2025-08-11,Completed,Blood Pressure Follow-up,8.0
+F00906,PT0275,P022,Consultant C,2025-06-09,Completed,Medication Adherence,14.0
+F00907,PT0259,P003,Consultant C,2025-12-02,Pending,Diabetes A1C Test,
+F00908,PT0234,P020,Consultant D,2025-04-23,Overdue,Preventive Screening,29.0
+F00909,PT0287,P020,Consultant A,2025-02-24,Completed,Post-Discharge Follow-up,14.0
+F00910,PT0052,P011,Consultant A,2025-07-07,Completed,Medication Adherence,4.0
+F00911,PT0371,P002,Consultant B,2025-06-08,Pending,Medication Adherence,
+F00912,PT0298,P012,Consultant C,2025-05-01,Pending,Blood Pressure Follow-up,
+F00913,PT0351,P001,Consultant A,2025-09-09,Completed,Medication Adherence,7.0
+F00914,PT0209,P007,Consultant C,2025-02-21,Completed,Preventive Screening,3.0
+F00915,PT0228,P007,Consultant D,2025-12-09,Pending,Diabetes A1C Test,
+F00916,PT0232,P007,Consultant E,2025-07-20,Completed,Medication Adherence,1.0
+F00917,PT0420,P016,Consultant D,2025-06-29,Pending,Preventive Screening,
+F00918,PT0371,P002,Consultant B,2025-03-08,Pending,Blood Pressure Follow-up,
+F00919,PT0489,P021,Consultant E,2025-08-15,Overdue,Medication Adherence,45.0
+F00920,PT0065,P021,Consultant E,2025-05-19,Overdue,Post-Discharge Follow-up,29.0
+F00921,PT0002,P014,Consultant A,2025-12-06,Completed,Diabetes A1C Test,8.0
+F00922,PT0275,P022,Consultant B,2025-07-05,Completed,Annual Wellness Visit,11.0
+F00923,PT0125,P006,Consultant E,2025-06-05,Completed,Post-Discharge Follow-up,2.0
+F00924,PT0220,P016,Consultant B,2025-03-06,Completed,Diabetes A1C Test,5.0
+F00925,PT0473,P013,Consultant B,2025-06-07,Completed,Annual Wellness Visit,5.0
+F00926,PT0359,P004,Consultant D,2025-10-08,Completed,Diabetes A1C Test,7.0
+F00927,PT0073,P011,Consultant A,2025-06-22,Overdue,Preventive Screening,19.0
+F00928,PT0395,P018,Consultant E,2025-07-02,Completed,Diabetes A1C Test,5.0
+F00929,PT0452,P008,Consultant B,2025-01-09,Completed,Medication Adherence,10.0
+F00930,PT0147,P019,Consultant C,2025-05-25,Pending,Preventive Screening,
+F00931,PT0440,P025,Consultant A,2025-02-21,Pending,Preventive Screening,
+F00932,PT0308,P015,Consultant D,2025-04-11,Pending,Post-Discharge Follow-up,
+F00933,PT0192,P005,Consultant B,2025-08-26,Completed,Diabetes A1C Test,9.0
+F00934,PT0479,P002,Consultant D,2025-04-30,Completed,Blood Pressure Follow-up,11.0
+F00935,PT0129,P023,Consultant E,2025-05-28,Completed,Post-Discharge Follow-up,11.0
+F00936,PT0140,P021,Consultant B,2025-02-03,Overdue,Post-Discharge Follow-up,31.0
+F00937,PT0268,P025,Consultant D,2025-10-02,Completed,Annual Wellness Visit,10.0
+F00938,PT0188,P007,Consultant C,2025-01-10,Overdue,Blood Pressure Follow-up,27.0
+F00939,PT0180,P014,Consultant A,2025-01-23,Pending,Diabetes A1C Test,
+F00940,PT0319,P008,Consultant C,2025-06-09,Completed,Diabetes A1C Test,14.0
+F00941,PT0467,P012,Consultant C,2025-02-12,Pending,Preventive Screening,
+F00942,PT0498,P011,Consultant A,2025-03-02,Completed,Preventive Screening,14.0
+F00943,PT0447,P007,Consultant E,2025-09-28,Completed,Medication Adherence,5.0
+F00944,PT0332,P019,Consultant D,2025-03-14,Completed,Annual Wellness Visit,4.0
+F00945,PT0161,P018,Consultant E,2025-07-17,Pending,Annual Wellness Visit,
+F00946,PT0073,P011,Consultant B,2025-02-01,Overdue,Preventive Screening,21.0
+F00947,PT0241,P006,Consultant D,2025-10-09,Completed,Post-Discharge Follow-up,10.0
+F00948,PT0118,P011,Consultant A,2025-02-15,Completed,Blood Pressure Follow-up,1.0
+F00949,PT0330,P001,Consultant B,2025-06-02,Completed,Medication Adherence,1.0
+F00950,PT0496,P004,Consultant B,2025-02-24,Pending,Preventive Screening,
+F00951,PT0383,P007,Consultant E,2025-08-27,Completed,Preventive Screening,2.0
+F00952,PT0263,P009,Consultant A,2025-11-19,Completed,Medication Adherence,1.0
+F00953,PT0338,P009,Consultant C,2025-12-17,Overdue,Preventive Screening,19.0
+F00954,PT0173,P021,Consultant A,2025-09-17,Completed,Blood Pressure Follow-up,13.0
+F00955,PT0338,P009,Consultant C,2025-11-22,Completed,Medication Adherence,11.0
+F00956,PT0438,P021,Consultant C,2025-07-06,Pending,Annual Wellness Visit,
+F00957,PT0265,P009,Consultant B,2025-08-13,Completed,Blood Pressure Follow-up,2.0
+F00958,PT0260,P010,Consultant B,2025-12-28,Completed,Annual Wellness Visit,9.0
+F00959,PT0224,P016,Consultant E,2025-09-28,Completed,Preventive Screening,3.0
+F00960,PT0031,P004,Consultant E,2025-01-02,Overdue,Medication Adherence,29.0
+F00961,PT0323,P004,Consultant E,2025-01-29,Completed,Preventive Screening,8.0
+F00962,PT0340,P009,Consultant D,2025-02-24,Completed,Medication Adherence,2.0
+F00963,PT0248,P018,Consultant E,2025-02-26,Completed,Post-Discharge Follow-up,12.0
+F00964,PT0163,P018,Consultant B,2025-03-08,Completed,Diabetes A1C Test,14.0
+F00965,PT0342,P024,Consultant E,2025-11-21,Pending,Medication Adherence,
+F00966,PT0315,P021,Consultant A,2025-10-02,Completed,Diabetes A1C Test,8.0
+F00967,PT0027,P015,Consultant B,2025-01-21,Completed,Medication Adherence,14.0
+F00968,PT0215,P014,Consultant A,2025-01-04,Overdue,Diabetes A1C Test,32.0
+F00969,PT0135,P019,Consultant E,2025-01-08,Pending,Preventive Screening,
+F00970,PT0408,P012,Consultant E,2025-07-07,Pending,Blood Pressure Follow-up,
+F00971,PT0146,P020,Consultant A,2025-01-08,Completed,Diabetes A1C Test,9.0
+F00972,PT0400,P007,Consultant C,2025-04-10,Pending,Diabetes A1C Test,
+F00973,PT0248,P018,Consultant B,2025-03-25,Completed,Annual Wellness Visit,7.0
+F00974,PT0194,P010,Consultant D,2025-11-05,Completed,Preventive Screening,1.0
+F00975,PT0331,P015,Consultant E,2025-06-30,Pending,Medication Adherence,
+F00976,PT0131,P024,Consultant D,2025-01-11,Completed,Medication Adherence,11.0
+F00977,PT0128,P005,Consultant C,2025-02-03,Pending,Medication Adherence,
+F00978,PT0277,P019,Consultant B,2025-10-23,Completed,Blood Pressure Follow-up,2.0
+F00979,PT0220,P016,Consultant B,2025-02-15,Pending,Blood Pressure Follow-up,
+F00980,PT0264,P025,Consultant D,2025-06-02,Completed,Diabetes A1C Test,2.0
+F00981,PT0330,P001,Consultant D,2025-01-05,Completed,Diabetes A1C Test,1.0
+F00982,PT0037,P025,Consultant E,2025-05-13,Completed,Diabetes A1C Test,1.0
+F00983,PT0160,P005,Consultant A,2025-11-14,Completed,Post-Discharge Follow-up,4.0
+F00984,PT0204,P023,Consultant B,2025-05-28,Overdue,Post-Discharge Follow-up,33.0
+F00985,PT0019,P022,Consultant A,2025-04-23,Overdue,Annual Wellness Visit,31.0
+F00986,PT0303,P001,Consultant D,2025-11-04,Completed,Annual Wellness Visit,2.0
+F00987,PT0431,P008,Consultant C,2025-04-28,Pending,Annual Wellness Visit,
+F00988,PT0207,P022,Consultant A,2025-07-13,Completed,Medication Adherence,6.0
+F00989,PT0234,P020,Consultant E,2025-07-18,Pending,Preventive Screening,
+F00990,PT0233,P008,Consultant B,2025-04-29,Completed,Preventive Screening,12.0
+F00991,PT0224,P016,Consultant C,2025-04-30,Overdue,Blood Pressure Follow-up,34.0
+F00992,PT0216,P019,Consultant A,2025-06-16,Completed,Annual Wellness Visit,2.0
+F00993,PT0229,P008,Consultant C,2025-09-13,Pending,Medication Adherence,
+F00994,PT0270,P020,Consultant D,2025-09-16,Completed,Post-Discharge Follow-up,3.0
+F00995,PT0298,P012,Consultant A,2025-06-13,Pending,Medication Adherence,
+F00996,PT0362,P019,Consultant C,2025-02-26,Completed,Diabetes A1C Test,6.0
+F00997,PT0072,P019,Consultant D,2025-09-10,Completed,Blood Pressure Follow-up,2.0
+F00998,PT0264,P025,Consultant B,2025-04-30,Pending,Post-Discharge Follow-up,
+F00999,PT0448,P017,Consultant D,2025-09-17,Completed,Annual Wellness Visit,10.0
+F01000,PT0499,P020,Consultant B,2025-07-12,Completed,Preventive Screening,5.0
+F01001,PT0464,P003,Consultant E,2025-08-25,Completed,Diabetes A1C Test,11.0
+F01002,PT0459,P020,Consultant A,2025-03-20,Completed,Blood Pressure Follow-up,7.0
+F01003,PT0363,P016,Consultant D,2025-07-09,Pending,Blood Pressure Follow-up,
+F01004,PT0229,P008,Consultant D,2025-03-14,Completed,Annual Wellness Visit,8.0
+F01005,PT0438,P021,Consultant A,2025-01-14,Completed,Medication Adherence,8.0
+F01006,PT0145,P005,Consultant E,2025-08-26,Completed,Annual Wellness Visit,14.0
+F01007,PT0163,P018,Consultant C,2025-11-30,Completed,Medication Adherence,13.0
+F01008,PT0318,P023,Consultant B,2025-09-04,Completed,Preventive Screening,11.0
+F01009,PT0036,P013,Consultant B,2025-02-20,Pending,Medication Adherence,
+F01010,PT0083,P001,Consultant E,2025-01-09,Completed,Diabetes A1C Test,4.0
+F01011,PT0397,P016,Consultant A,2025-06-04,Overdue,Post-Discharge Follow-up,24.0
+F01012,PT0349,P015,Consultant D,2025-12-10,Pending,Diabetes A1C Test,
+F01013,PT0354,P013,Consultant E,2025-03-30,Completed,Blood Pressure Follow-up,3.0
+F01014,PT0484,P012,Consultant D,2025-12-17,Completed,Post-Discharge Follow-up,13.0
+F01015,PT0159,P023,Consultant D,2025-04-06,Completed,Post-Discharge Follow-up,3.0
+F01016,PT0029,P024,Consultant A,2025-08-18,Completed,Medication Adherence,5.0
+F01017,PT0087,P016,Consultant A,2025-08-17,Completed,Preventive Screening,3.0
+F01018,PT0484,P012,Consultant B,2025-03-15,Overdue,Medication Adherence,36.0
+F01019,PT0428,P017,Consultant B,2025-06-23,Overdue,Diabetes A1C Test,42.0
+F01020,PT0288,P009,Consultant D,2025-09-01,Pending,Medication Adherence,
+F01021,PT0155,P010,Consultant C,2025-11-06,Pending,Diabetes A1C Test,
+F01022,PT0159,P023,Consultant D,2025-09-16,Completed,Medication Adherence,9.0
+F01023,PT0148,P014,Consultant A,2025-05-15,Completed,Post-Discharge Follow-up,7.0
+F01024,PT0486,P011,Consultant D,2025-10-30,Overdue,Preventive Screening,31.0
+F01025,PT0104,P013,Consultant C,2025-07-09,Completed,Diabetes A1C Test,1.0
+F01026,PT0487,P011,Consultant A,2025-12-18,Completed,Post-Discharge Follow-up,6.0
+F01027,PT0399,P012,Consultant B,2025-08-31,Overdue,Diabetes A1C Test,34.0
+F01028,PT0275,P022,Consultant A,2025-06-17,Completed,Post-Discharge Follow-up,12.0
+F01029,PT0138,P015,Consultant C,2025-01-05,Overdue,Blood Pressure Follow-up,28.0
+F01030,PT0125,P006,Consultant C,2025-07-30,Completed,Medication Adherence,11.0
+F01031,PT0075,P007,Consultant E,2025-11-01,Completed,Medication Adherence,8.0
+F01032,PT0237,P007,Consultant C,2025-05-11,Completed,Diabetes A1C Test,6.0
+F01033,PT0373,P023,Consultant E,2025-12-27,Completed,Annual Wellness Visit,2.0
+F01034,PT0321,P011,Consultant E,2025-05-13,Completed,Diabetes A1C Test,13.0
+F01035,PT0492,P017,Consultant D,2025-04-18,Pending,Medication Adherence,
+F01036,PT0458,P007,Consultant B,2025-08-22,Pending,Preventive Screening,
+F01037,PT0273,P004,Consultant B,2025-03-31,Completed,Preventive Screening,1.0
+F01038,PT0061,P011,Consultant A,2025-02-08,Completed,Medication Adherence,2.0
+F01039,PT0492,P017,Consultant D,2025-08-07,Pending,Post-Discharge Follow-up,
+F01040,PT0257,P016,Consultant A,2025-08-05,Completed,Diabetes A1C Test,8.0
+F01041,PT0226,P022,Consultant B,2025-11-12,Completed,Post-Discharge Follow-up,5.0
+F01042,PT0482,P006,Consultant C,2025-10-10,Completed,Medication Adherence,5.0
+F01043,PT0221,P003,Consultant A,2025-07-11,Completed,Diabetes A1C Test,4.0
+F01044,PT0080,P014,Consultant D,2025-10-24,Overdue,Annual Wellness Visit,41.0
+F01045,PT0138,P015,Consultant B,2025-04-06,Completed,Annual Wellness Visit,14.0
+F01046,PT0147,P019,Consultant D,2025-10-19,Overdue,Post-Discharge Follow-up,38.0
+F01047,PT0460,P022,Consultant B,2025-12-14,Completed,Medication Adherence,5.0
+F01048,PT0149,P024,Consultant A,2025-02-01,Completed,Medication Adherence,14.0
+F01049,PT0041,P020,Consultant A,2025-08-19,Completed,Medication Adherence,14.0
+F01050,PT0466,P009,Consultant A,2025-04-21,Overdue,Annual Wellness Visit,39.0
+F01051,PT0413,P009,Consultant D,2025-01-21,Completed,Blood Pressure Follow-up,4.0
+F01052,PT0376,P004,Consultant A,2025-05-30,Pending,Post-Discharge Follow-up,
+F01053,PT0280,P009,Consultant D,2025-08-23,Completed,Diabetes A1C Test,3.0
+F01054,PT0324,P010,Consultant D,2025-10-23,Completed,Diabetes A1C Test,5.0
+F01055,PT0250,P002,Consultant D,2025-03-23,Overdue,Post-Discharge Follow-up,42.0
+F01056,PT0168,P006,Consultant D,2025-05-04,Completed,Post-Discharge Follow-up,8.0
+F01057,PT0084,P023,Consultant E,2025-01-17,Completed,Preventive Screening,4.0
+F01058,PT0001,P009,Consultant C,2025-02-01,Completed,Diabetes A1C Test,6.0
+F01059,PT0316,P016,Consultant E,2025-10-09,Overdue,Blood Pressure Follow-up,34.0
+F01060,PT0409,P013,Consultant B,2025-11-06,Completed,Diabetes A1C Test,10.0
+F01061,PT0292,P017,Consultant B,2025-09-10,Completed,Diabetes A1C Test,12.0
+F01062,PT0408,P012,Consultant B,2025-10-21,Completed,Annual Wellness Visit,2.0
+F01063,PT0055,P013,Consultant B,2025-06-28,Pending,Preventive Screening,
+F01064,PT0469,P016,Consultant E,2025-08-08,Completed,Annual Wellness Visit,13.0
+F01065,PT0214,P016,Consultant D,2025-08-20,Completed,Medication Adherence,7.0
+F01066,PT0189,P005,Consultant B,2025-08-21,Completed,Diabetes A1C Test,14.0
+F01067,PT0048,P020,Consultant C,2025-04-16,Completed,Post-Discharge Follow-up,5.0
+F01068,PT0218,P014,Consultant E,2025-07-11,Completed,Annual Wellness Visit,10.0
+F01069,PT0251,P019,Consultant E,2025-10-07,Completed,Medication Adherence,1.0
+F01070,PT0116,P013,Consultant D,2025-09-11,Completed,Blood Pressure Follow-up,1.0
+F01071,PT0142,P004,Consultant A,2025-03-28,Pending,Annual Wellness Visit,
+F01072,PT0444,P015,Consultant A,2025-10-17,Completed,Diabetes A1C Test,11.0
+F01073,PT0203,P024,Consultant B,2025-02-09,Completed,Blood Pressure Follow-up,3.0
+F01074,PT0360,P017,Consultant C,2025-05-02,Pending,Post-Discharge Follow-up,
+F01075,PT0291,P010,Consultant E,2025-10-21,Completed,Annual Wellness Visit,5.0
+F01076,PT0372,P006,Consultant B,2025-06-28,Completed,Diabetes A1C Test,3.0
+F01077,PT0459,P020,Consultant A,2025-03-27,Completed,Diabetes A1C Test,3.0
+F01078,PT0249,P003,Consultant B,2025-07-11,Completed,Preventive Screening,1.0
+F01079,PT0157,P019,Consultant C,2025-01-31,Pending,Annual Wellness Visit,
+F01080,PT0106,P004,Consultant B,2025-06-22,Completed,Blood Pressure Follow-up,12.0
+F01081,PT0490,P008,Consultant A,2025-04-26,Completed,Medication Adherence,12.0
+F01082,PT0313,P019,Consultant E,2025-10-14,Completed,Blood Pressure Follow-up,14.0
+F01083,PT0100,P005,Consultant B,2025-11-16,Pending,Diabetes A1C Test,
+F01084,PT0435,P016,Consultant B,2025-04-09,Pending,Diabetes A1C Test,
+F01085,PT0448,P017,Consultant D,2025-03-25,Completed,Post-Discharge Follow-up,4.0
+F01086,PT0206,P020,Consultant E,2025-01-14,Completed,Blood Pressure Follow-up,1.0
+F01087,PT0363,P016,Consultant E,2025-11-27,Completed,Diabetes A1C Test,12.0
+F01088,PT0494,P001,Consultant C,2025-05-19,Completed,Annual Wellness Visit,14.0
+F01089,PT0179,P018,Consultant A,2025-08-16,Completed,Blood Pressure Follow-up,10.0
+F01090,PT0281,P021,Consultant D,2025-06-10,Pending,Post-Discharge Follow-up,
+F01091,PT0077,P021,Consultant A,2025-03-02,Completed,Diabetes A1C Test,3.0
+F01092,PT0415,P013,Consultant D,2025-04-12,Completed,Annual Wellness Visit,8.0
+F01093,PT0458,P007,Consultant E,2025-07-10,Completed,Blood Pressure Follow-up,5.0
+F01094,PT0192,P005,Consultant D,2025-04-04,Completed,Post-Discharge Follow-up,1.0
+F01095,PT0168,P006,Consultant C,2025-11-25,Pending,Annual Wellness Visit,
+F01096,PT0324,P010,Consultant C,2025-11-15,Completed,Annual Wellness Visit,8.0
+F01097,PT0389,P015,Consultant D,2025-08-17,Completed,Annual Wellness Visit,3.0
+F01098,PT0490,P008,Consultant A,2025-09-04,Pending,Blood Pressure Follow-up,
+F01099,PT0182,P005,Consultant B,2025-08-05,Completed,Blood Pressure Follow-up,7.0
+F01100,PT0133,P008,Consultant E,2025-11-19,Completed,Medication Adherence,3.0
+F01101,PT0064,P022,Consultant B,2025-12-26,Completed,Annual Wellness Visit,2.0
+F01102,PT0211,P019,Consultant A,2025-08-18,Overdue,Diabetes A1C Test,28.0
+F01103,PT0072,P019,Consultant E,2025-03-23,Completed,Preventive Screening,10.0
+F01104,PT0247,P003,Consultant E,2025-05-18,Pending,Blood Pressure Follow-up,
+F01105,PT0092,P019,Consultant A,2025-04-08,Overdue,Diabetes A1C Test,23.0
+F01106,PT0150,P020,Consultant A,2025-07-01,Pending,Preventive Screening,
+F01107,PT0141,P005,Consultant C,2025-01-06,Completed,Blood Pressure Follow-up,6.0
+F01108,PT0133,P008,Consultant B,2025-02-21,Completed,Post-Discharge Follow-up,4.0
+F01109,PT0451,P002,Consultant B,2025-12-08,Completed,Annual Wellness Visit,5.0
+F01110,PT0308,P015,Consultant D,2025-10-30,Completed,Medication Adherence,8.0
+F01111,PT0005,P019,Consultant D,2025-11-06,Completed,Diabetes A1C Test,5.0
+F01112,PT0288,P009,Consultant C,2025-03-09,Completed,Diabetes A1C Test,12.0
+F01113,PT0461,P011,Consultant E,2025-05-01,Overdue,Preventive Screening,31.0
+F01114,PT0229,P008,Consultant C,2025-12-25,Pending,Post-Discharge Follow-up,
+F01115,PT0447,P007,Consultant E,2025-04-03,Pending,Preventive Screening,
+F01116,PT0440,P025,Consultant C,2025-10-05,Overdue,Medication Adherence,15.0
+F01117,PT0394,P022,Consultant D,2025-11-21,Completed,Medication Adherence,7.0
+F01118,PT0271,P010,Consultant B,2025-04-17,Pending,Diabetes A1C Test,
+F01119,PT0437,P017,Consultant E,2025-10-29,Pending,Post-Discharge Follow-up,
+F01120,PT0422,P006,Consultant C,2025-11-13,Completed,Annual Wellness Visit,2.0
+F01121,PT0076,P020,Consultant E,2025-12-07,Completed,Blood Pressure Follow-up,8.0
+F01122,PT0163,P018,Consultant A,2025-09-24,Overdue,Blood Pressure Follow-up,23.0
+F01123,PT0136,P025,Consultant C,2025-09-27,Completed,Post-Discharge Follow-up,13.0
+F01124,PT0272,P025,Consultant E,2025-03-29,Completed,Blood Pressure Follow-up,12.0
+F01125,PT0278,P001,Consultant D,2025-03-11,Pending,Medication Adherence,
+F01126,PT0396,P020,Consultant A,2025-09-18,Pending,Blood Pressure Follow-up,
+F01127,PT0167,P006,Consultant E,2025-03-28,Completed,Blood Pressure Follow-up,3.0
+F01128,PT0296,P006,Consultant C,2025-07-11,Completed,Annual Wellness Visit,4.0
+F01129,PT0476,P012,Consultant D,2025-03-28,Pending,Post-Discharge Follow-up,
+F01130,PT0366,P003,Consultant C,2025-01-05,Completed,Annual Wellness Visit,3.0
+F01131,PT0223,P006,Consultant D,2025-03-28,Completed,Blood Pressure Follow-up,6.0
+F01132,PT0005,P019,Consultant D,2025-04-07,Completed,Post-Discharge Follow-up,9.0
+F01133,PT0126,P005,Consultant B,2025-11-27,Pending,Annual Wellness Visit,
+F01134,PT0148,P014,Consultant B,2025-05-06,Completed,Blood Pressure Follow-up,3.0
+F01135,PT0411,P018,Consultant E,2025-03-31,Completed,Post-Discharge Follow-up,10.0
+F01136,PT0163,P018,Consultant E,2025-12-26,Completed,Preventive Screening,1.0
+F01137,PT0215,P014,Consultant D,2025-01-21,Completed,Diabetes A1C Test,3.0
+F01138,PT0272,P025,Consultant C,2025-06-25,Completed,Annual Wellness Visit,1.0
+F01139,PT0240,P013,Consultant D,2025-04-10,Overdue,Diabetes A1C Test,26.0
+F01140,PT0404,P020,Consultant C,2025-11-28,Completed,Annual Wellness Visit,14.0
+F01141,PT0326,P013,Consultant E,2025-02-08,Completed,Annual Wellness Visit,4.0
+F01142,PT0254,P001,Consultant A,2025-10-22,Pending,Diabetes A1C Test,
+F01143,PT0269,P014,Consultant B,2025-10-03,Completed,Post-Discharge Follow-up,13.0
+F01144,PT0496,P004,Consultant C,2025-08-26,Completed,Annual Wellness Visit,3.0
+F01145,PT0291,P010,Consultant B,2025-07-15,Completed,Annual Wellness Visit,10.0
+F01146,PT0498,P011,Consultant D,2025-01-11,Pending,Post-Discharge Follow-up,
+F01147,PT0084,P023,Consultant A,2025-06-14,Completed,Medication Adherence,8.0
+F01148,PT0289,P015,Consultant D,2025-01-29,Completed,Medication Adherence,2.0
+F01149,PT0121,P024,Consultant B,2025-07-20,Overdue,Blood Pressure Follow-up,42.0
+F01150,PT0041,P020,Consultant C,2025-01-06,Completed,Annual Wellness Visit,9.0
+F01151,PT0163,P018,Consultant D,2025-03-30,Completed,Diabetes A1C Test,4.0
+F01152,PT0146,P020,Consultant D,2025-08-06,Completed,Preventive Screening,2.0
+F01153,PT0291,P010,Consultant A,2025-04-16,Completed,Diabetes A1C Test,4.0
+F01154,PT0149,P024,Consultant A,2025-01-07,Pending,Preventive Screening,
+F01155,PT0151,P025,Consultant C,2025-05-25,Overdue,Preventive Screening,34.0
+F01156,PT0066,P019,Consultant C,2025-03-12,Completed,Diabetes A1C Test,7.0
+F01157,PT0467,P012,Consultant D,2025-06-28,Pending,Blood Pressure Follow-up,
+F01158,PT0302,P019,Consultant A,2025-04-11,Overdue,Medication Adherence,24.0
+F01159,PT0234,P020,Consultant D,2025-09-25,Completed,Blood Pressure Follow-up,8.0
+F01160,PT0373,P023,Consultant A,2025-08-05,Completed,Preventive Screening,7.0
+F01161,PT0047,P017,Consultant E,2025-05-30,Completed,Diabetes A1C Test,5.0
+F01162,PT0065,P021,Consultant C,2025-08-08,Completed,Annual Wellness Visit,1.0
+F01163,PT0497,P004,Consultant C,2025-02-21,Completed,Post-Discharge Follow-up,14.0
+F01164,PT0461,P011,Consultant A,2025-09-11,Completed,Post-Discharge Follow-up,1.0
+F01165,PT0225,P016,Consultant B,2025-06-03,Completed,Preventive Screening,4.0
+F01166,PT0196,P015,Consultant C,2025-10-14,Completed,Diabetes A1C Test,3.0
+F01167,PT0317,P006,Consultant C,2025-02-09,Completed,Medication Adherence,5.0
+F01168,PT0457,P006,Consultant C,2025-08-08,Completed,Blood Pressure Follow-up,5.0
+F01169,PT0127,P020,Consultant E,2025-07-19,Pending,Post-Discharge Follow-up,
+F01170,PT0270,P020,Consultant A,2025-03-26,Completed,Blood Pressure Follow-up,10.0
+F01171,PT0075,P007,Consultant E,2025-07-09,Overdue,Preventive Screening,39.0
+F01172,PT0298,P012,Consultant B,2025-08-03,Completed,Post-Discharge Follow-up,14.0
+F01173,PT0251,P019,Consultant D,2025-03-30,Completed,Diabetes A1C Test,5.0
+F01174,PT0032,P008,Consultant C,2025-02-02,Completed,Preventive Screening,12.0
+F01175,PT0030,P008,Consultant E,2025-06-23,Completed,Diabetes A1C Test,1.0
+F01176,PT0408,P012,Consultant C,2025-09-04,Completed,Preventive Screening,6.0
+F01177,PT0211,P019,Consultant A,2025-07-20,Overdue,Preventive Screening,20.0
+F01178,PT0456,P025,Consultant E,2025-11-05,Completed,Annual Wellness Visit,6.0
+F01179,PT0395,P018,Consultant A,2025-10-25,Pending,Diabetes A1C Test,
+F01180,PT0234,P020,Consultant C,2025-12-11,Completed,Medication Adherence,2.0
+F01181,PT0456,P025,Consultant D,2025-02-18,Completed,Blood Pressure Follow-up,8.0
+F01182,PT0210,P013,Consultant E,2025-05-15,Completed,Blood Pressure Follow-up,9.0
+F01183,PT0331,P015,Consultant D,2025-07-12,Completed,Annual Wellness Visit,1.0
+F01184,PT0262,P002,Consultant C,2025-08-01,Completed,Blood Pressure Follow-up,8.0
+F01185,PT0402,P007,Consultant D,2025-03-09,Overdue,Preventive Screening,42.0
+F01186,PT0321,P011,Consultant B,2025-07-26,Overdue,Post-Discharge Follow-up,39.0
+F01187,PT0292,P017,Consultant A,2025-07-08,Overdue,Preventive Screening,43.0
+F01188,PT0462,P007,Consultant A,2025-09-23,Completed,Blood Pressure Follow-up,12.0
+F01189,PT0168,P006,Consultant E,2025-10-20,Pending,Annual Wellness Visit,
+F01190,PT0416,P001,Consultant D,2025-09-01,Overdue,Preventive Screening,19.0
+F01191,PT0192,P005,Consultant A,2025-01-06,Completed,Post-Discharge Follow-up,14.0
+F01192,PT0040,P001,Consultant D,2025-11-29,Completed,Post-Discharge Follow-up,1.0
+F01193,PT0103,P025,Consultant B,2025-07-06,Completed,Medication Adherence,5.0
+F01194,PT0390,P017,Consultant D,2025-01-18,Pending,Blood Pressure Follow-up,
+F01195,PT0188,P007,Consultant B,2025-08-16,Overdue,Blood Pressure Follow-up,22.0
+F01196,PT0338,P009,Consultant E,2025-05-06,Overdue,Diabetes A1C Test,33.0
+F01197,PT0192,P005,Consultant D,2025-12-07,Completed,Diabetes A1C Test,8.0
+F01198,PT0488,P025,Consultant D,2025-12-25,Completed,Annual Wellness Visit,7.0
+F01199,PT0354,P013,Consultant B,2025-04-04,Completed,Medication Adherence,3.0
+F01200,PT0067,P021,Consultant D,2025-10-22,Completed,Preventive Screening,14.0

@@ -1,0 +1,26 @@
+provider_id,provider_name,provider_group,region,total_claims,total_claim_cost,total_followups,completed_followups,followup_completion_rate,provider_rank
+P006,Connie Lawrence,East Region ACO,North,82,122886.91,49,37,0.7551,1
+P014,Michele Williams,North Region ACO,West,63,90235.85,41,30,0.7317,2
+P008,Gina Moore,East Region ACO,North,107,174173.96,62,44,0.7097,3
+P011,Monica Herrera,West Region ACO,North,94,139697.75,54,38,0.7037,4
+P002,Noah Rhodes,South Region ACO,South,49,58909.34,33,23,0.697,5
+P024,Tommy Walter,East Region ACO,South,71,90923.66,42,29,0.6905,6
+P015,Dylan Miller,East Region ACO,South,75,111473.58,48,33,0.6875,7
+P003,Angie Henderson,West Region ACO,North,59,79104.6,34,23,0.6765,8
+P013,Lisa Hensley,South Region ACO,East,95,142098.33,49,33,0.6735,9
+P016,Brian Ramirez,South Region ACO,East,144,212635.69,75,50,0.6667,10
+P005,Cristian Santos,South Region ACO,West,63,90669.18,44,29,0.6591,11
+P004,Daniel Wagner,South Region ACO,South,71,98208.8,43,28,0.6512,12
+P023,Ethan Adams,East Region ACO,West,63,102210.26,40,26,0.65,13
+P020,Carla Gray,East Region ACO,North,83,133530.73,77,50,0.6494,14
+P022,Patty Perez,South Region ACO,East,69,89195.53,36,23,0.6389,15
+P009,Gabrielle Davis,North Region ACO,East,107,166032.41,66,42,0.6364,16
+P025,Matthew Foster,North Region ACO,North,80,115408.62,47,29,0.617,17
+P019,Lisa Jackson,South Region ACO,North,103,146532.4,67,41,0.6119,18
+P010,Ryan Munoz,North Region ACO,West,61,98273.87,28,17,0.6071,19
+P018,Derek Zuniga,East Region ACO,South,82,132957.05,48,29,0.6042,20
+P021,Margaret Hawkins DDS,South Region ACO,West,62,97010.55,31,18,0.5806,21
+P007,Abigail Shaffer,East Region ACO,East,82,123337.94,57,33,0.5789,22
+P012,Jamie Arnold,East Region ACO,South,95,154849.79,48,27,0.5625,23
+P001,Allison Hill,North Region ACO,North,55,85188.54,34,19,0.5588,24
+P017,Holly Wood,South Region ACO,South,85,122104.36,47,22,0.4681,25

@@ -1,0 +1,6 @@
+consultant_name,total_followups,completed_followups,pending_followups,overdue_followups,completion_rate,avg_days_to_complete
+Consultant A,240,151,48,41,0.6292,12.24
+Consultant B,231,137,59,35,0.5931,11.55
+Consultant C,234,154,41,39,0.6581,11.63
+Consultant D,248,155,53,40,0.625,11.77
+Consultant E,247,176,45,26,0.7126,10.18

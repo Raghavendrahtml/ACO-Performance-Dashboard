@@ -1,0 +1,26 @@
+provider_id,provider_name,provider_group,region,specialty,active_status
+P001,Allison Hill,North Region ACO,North,Endocrinology,Active
+P002,Noah Rhodes,South Region ACO,South,Primary Care,Active
+P003,Angie Henderson,West Region ACO,North,Primary Care,Active
+P004,Daniel Wagner,South Region ACO,South,Internal Medicine,Active
+P005,Cristian Santos,South Region ACO,West,Cardiology,Inactive
+P006,Connie Lawrence,East Region ACO,North,Cardiology,Inactive
+P007,Abigail Shaffer,East Region ACO,East,Cardiology,Active
+P008,Gina Moore,East Region ACO,North,Primary Care,Inactive
+P009,Gabrielle Davis,North Region ACO,East,Endocrinology,Active
+P010,Ryan Munoz,North Region ACO,West,Internal Medicine,Active
+P011,Monica Herrera,West Region ACO,North,Internal Medicine,Active
+P012,Jamie Arnold,East Region ACO,South,Primary Care,Active
+P013,Lisa Hensley,South Region ACO,East,Primary Care,Active
+P014,Michele Williams,North Region ACO,West,Endocrinology,Inactive
+P015,Dylan Miller,East Region ACO,South,Endocrinology,Active
+P016,Brian Ramirez,South Region ACO,East,Primary Care,Active
+P017,Holly Wood,South Region ACO,South,Pulmonology,Inactive
+P018,Derek Zuniga,East Region ACO,South,Endocrinology,Active
+P019,Lisa Jackson,South Region ACO,North,Endocrinology,Inactive
+P020,Carla Gray,East Region ACO,North,Cardiology,Active
+P021,Margaret Hawkins DDS,South Region ACO,West,Pulmonology,Inactive
+P022,Patty Perez,South Region ACO,East,Cardiology,Active
+P023,Ethan Adams,East Region ACO,West,Internal Medicine,Inactive
+P024,Tommy Walter,East Region ACO,South,Cardiology,Inactive
+P025,Matthew Foster,North Region ACO,North,Primary Care,Active
